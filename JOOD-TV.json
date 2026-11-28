@@ -14,16 +14,6 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
-              "channel_name": "مؤقت طوارئ",
-              "url": "http://tv.nv2.info/live/Ez48880/25125mu94/906544.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "IPTVSmartersPlayer",
-              "referer": "",
-              "order": 0
-            },
-            {
               "channel_name": "كويك نت 1",
               "url": "http://45.67.56.78/Sport1/index.m3u8",
               "logo_url": "",
@@ -31,7 +21,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 1
+              "order": 0
             },
             {
               "channel_name": "TOD S1",
@@ -41,7 +31,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://player.majedfiles.site/",
-              "order": 2,
+              "order": 1,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -54,7 +44,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 2
             },
             {
               "channel_name": "سوبر 1",
@@ -64,7 +54,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -77,7 +67,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
+              "order": 4
             },
             {
               "channel_name": "الفجر 1",
@@ -87,7 +77,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "الوان 1",
@@ -97,7 +87,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 7
+              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
