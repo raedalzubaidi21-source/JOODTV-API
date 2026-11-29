@@ -37,16 +37,6 @@
               }
             },
             {
-              "channel_name": "beIN F1",
-              "url": "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275074.ts",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 2
-            },
-            {
               "channel_name": "سوبر 1",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
               "logo_url": "",
@@ -54,7 +44,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 3,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -67,7 +57,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 3
             },
             {
               "channel_name": "kora vip",
@@ -77,7 +67,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://pl.matchlivehd.com/",
-              "order": 5,
+              "order": 4,
               "headers": {
                 "Origin": "https://pl.matchlivehd.com"
               }
@@ -90,7 +80,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "الفجر 1",
@@ -100,7 +90,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 7
+              "order": 6
             },
             {
               "channel_name": "الوان 1",
@@ -110,7 +100,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 8
+              "order": 7
             },
             {
               "channel_name": "متعدد",
@@ -120,7 +110,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 9
+              "order": 8
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
