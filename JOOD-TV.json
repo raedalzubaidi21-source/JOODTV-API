@@ -97,7 +97,10 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Android)",
               "referer": "",
-              "order": 7
+              "order": 7,
+              "headers": {
+                "Icy-MetaData": "1"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
