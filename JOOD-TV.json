@@ -195,6 +195,16 @@
               }
             },
             {
+              "channel_name": "Be-2",
+              "url": "https://ec.koooracity.press/ruoe1.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 6
+            },
+            {
               "channel_name": "اوسكار",
               "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1325.css?token=NmxlTFVyS0thOHJPVXoz",
               "logo_url": "",
@@ -202,7 +212,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 6
+              "order": 7
             },
             {
               "channel_name": "الفجر",
@@ -212,7 +222,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 7,
+              "order": 8,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -225,7 +235,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 8
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
