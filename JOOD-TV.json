@@ -111,6 +111,16 @@
               "user_agent": "",
               "referer": "alktlin12",
               "order": 8
+            },
+            {
+              "channel_name": "متعدد",
+              "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
