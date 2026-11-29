@@ -156,6 +156,19 @@
               }
             },
             {
+              "channel_name": "tod-2",
+              "url": "https://mejarhosting.store/hdntl=exp=1795986027~acl=%2Fr2s%2F6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa%2F*~id=ee3c1c38-6491-4d79-a76f-bb2c520e91f0~data=hdntl,aXA9MTg4LjcyLjQ2LjExNixjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PTcxNDc3ZjRiNjQzOCx1YT00Y2VhYmJlODNlMGEscGtnPXVmcmVl~hmac=0f2932584d230dd0d296f075b1c75338e6949af03ceecfff49ac3eaf7b8d247d/r2s/6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa/360p/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://milanotv.cfd/",
+              "order": 3,
+              "headers": {
+                "Origin": "https://milanotv.cfd"
+              }
+            },
+            {
               "channel_name": "سوبر",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv2",
               "logo_url": "",
@@ -163,7 +176,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -176,7 +189,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://pl.matchlivehd.com/",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "Origin": "https://pl.matchlivehd.com"
               }
@@ -189,7 +202,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://v1.sisi20.top/",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "Origin": "https://v1.sisi20.top"
               }
@@ -202,7 +215,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 7
             },
             {
               "channel_name": "الفجر",
@@ -212,7 +225,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 7,
+              "order": 8,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -225,20 +238,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 8
-            },
-            {
-              "channel_name": "tod-2",
-              "url": "https://mejarhosting.store/hdntl=exp=1795986027~acl=%2Fr2s%2F6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa%2F*~id=ee3c1c38-6491-4d79-a76f-bb2c520e91f0~data=hdntl,aXA9MTg4LjcyLjQ2LjExNixjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PTcxNDc3ZjRiNjQzOCx1YT00Y2VhYmJlODNlMGEscGtnPXVmcmVl~hmac=0f2932584d230dd0d296f075b1c75338e6949af03ceecfff49ac3eaf7b8d247d/r2s/6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa/360p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://milanotv.cfd/",
-              "order": 9,
-              "headers": {
-                "Origin": "https://milanotv.cfd"
-              }
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
