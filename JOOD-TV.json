@@ -156,19 +156,6 @@
               }
             },
             {
-              "channel_name": "kora vip",
-              "url": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 3,
-              "headers": {
-                "Origin": "https://pl.matchlivehd.com"
-              }
-            },
-            {
               "channel_name": "سوبر",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv2",
               "logo_url": "",
@@ -176,9 +163,22 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+              }
+            },
+            {
+              "channel_name": "kora vip",
+              "url": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://pl.matchlivehd.com/",
+              "order": 4,
+              "headers": {
+                "Origin": "https://pl.matchlivehd.com"
               }
             },
             {
