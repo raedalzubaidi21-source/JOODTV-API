@@ -205,16 +205,6 @@
               "order": 6
             },
             {
-              "channel_name": "اوسكار",
-              "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1325.css?token=NmxlTFVyS0thOHJPVXoz",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 7
-            },
-            {
               "channel_name": "الفجر",
               "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=90",
               "logo_url": "",
@@ -222,7 +212,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 8,
+              "order": 7,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -235,7 +225,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 9
+              "order": 8
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
