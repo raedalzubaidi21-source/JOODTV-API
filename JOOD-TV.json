@@ -130,6 +130,19 @@
               "order": 0
             },
             {
+              "channel_name": "TOD S1",
+              "url": "https://smarter.majedfiles.site/live/ch2/v1.1795976059.2.4de1557b94d0b6dcffa6df0c1db95248.19a31096062ec3bf/master.css",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://player.majedfiles.site/",
+              "order": 1,
+              "headers": {
+                "Origin": "https://player.majedfiles.site"
+              }
+            },
+            {
               "channel_name": "TOD",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
               "logo_url": "",
@@ -137,7 +150,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -150,7 +163,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "سوبر",
@@ -160,7 +173,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -173,7 +186,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 4
+              "order": 5
             },
             {
               "channel_name": "الفجر",
@@ -183,7 +196,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -196,7 +209,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 6
+              "order": 7
             },
             {
               "channel_name": "GOOD",
@@ -206,7 +219,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 7
+              "order": 8
             },
             {
               "channel_name": "Falcon",
@@ -216,7 +229,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
