@@ -841,8 +841,22 @@
       "channels": []
     },
     {
-      "category_name": "مباراة ريال مدريد",
-      "channels": [],
+      "category_name": "TOD",
+      "channels": [
+        {
+          "channel_name": "TOD S1",
+          "url": "https://smarter.majedfiles.site/live/ch1/v1.1795968173.2.60d0fb5177a3deeaa3e26e6405253662.19ccc2bbabc5097b/master.css",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referer": "https://player.majedfiles.site/",
+          "order": 0,
+          "headers": {
+            "Origin": "https://player.majedfiles.site"
+          }
+        }
+      ],
       "sub_categories": [],
       "category_logo": "https://d.top4top.io/p_3969xomdx1.jpg"
     },
