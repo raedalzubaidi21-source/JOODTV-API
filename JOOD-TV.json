@@ -74,21 +74,21 @@
               "order": 0
             },
             {
-              "channel_name": "TOD S1",
-              "url": "https://smarter.majedfiles.site/live/ch2/v1.1795976059.2.4de1557b94d0b6dcffa6df0c1db95248.19a31096062ec3bf/master.css",
+              "channel_name": "TOD",
+              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://player.majedfiles.site/",
+              "user_agent": "stvnew2026",
+              "referer": "",
               "order": 1,
               "headers": {
-                "Origin": "https://player.majedfiles.site"
+                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
             },
             {
-              "channel_name": "TOD",
-              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
+              "channel_name": "سوبر",
+              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv2",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
@@ -100,68 +100,6 @@
               }
             },
             {
-              "channel_name": "tod-2",
-              "url": "https://mejarhosting.store/hdntl=exp=1795986678~acl=%2Fr2s%2F6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa%2F*~id=39c80f63-f148-4547-ba0e-35b88f61988f~data=hdntl,aXA9MTg4LjcyLjQ2LjExNixjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PTcxNDc3ZjRiNjQzOCx1YT00Y2VhYmJlODNlMGEscGtnPXVmcmVl~hmac=804936efc8e9843d0377e9fc0da14c6fb13c20d84141ee2427b7437e878b703a/r2s/6127d0b4b46d58c2e7aff92673eb3e0cfe46944125f23451edc4671156ffe16e2c824e696adf9c983c5e98e4018a9131180516c28479a323a3719ac9cbd80baa/master.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://milanotv.cfd/",
-              "order": 3,
-              "headers": {
-                "Origin": "https://milanotv.cfd"
-              }
-            },
-            {
-              "channel_name": "سوبر",
-              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv2",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "stvnew2026",
-              "referer": "",
-              "order": 4,
-              "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "kora vip",
-              "url": "https://k3.baranewssumsel.online/hls/kora2/480p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 5,
-              "headers": {
-                "Origin": "https://pl.matchlivehd.com"
-              }
-            },
-            {
-              "channel_name": "B2",
-              "url": "https://app3.sisi20.top/broadcast/yZw3o_hZhALoc2_gCNMbtQ/1795967480/1795967219/1/bein202.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://v1.sisi20.top/",
-              "order": 6,
-              "headers": {
-                "Origin": "https://v1.sisi20.top"
-              }
-            },
-            {
-              "channel_name": "Be-2",
-              "url": "https://ec.koooracity.press/ruoe1.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 7
-            },
-            {
               "channel_name": "الفجر",
               "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=90",
               "logo_url": "",
@@ -169,20 +107,10 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 8,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
-            },
-            {
-              "channel_name": "الوان 2",
-              "url": "http://assets.pushyourcss2.world/hls/10b4828bbae2fa13c69ab4b1e59d527e8e25cc8ca46e89fe175747bdc09d4160.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "alktlin12",
-              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
