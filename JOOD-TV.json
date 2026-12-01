@@ -24,19 +24,6 @@
               "order": 0
             },
             {
-              "channel_name": "TOD S1",
-              "url": "https://smarter.majedfiles.site/live/ch1/v1.1795968173.2.60d0fb5177a3deeaa3e26e6405253662.19ccc2bbabc5097b/master.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://player.majedfiles.site/",
-              "order": 1,
-              "headers": {
-                "Origin": "https://player.majedfiles.site"
-              }
-            },
-            {
               "channel_name": "سوبر 1",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
               "logo_url": "",
@@ -44,32 +31,9 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 1,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "KORA CITY 1",
-              "url": "https://mov.kooraciity.net/foot1.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "kora vip",
-              "url": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 4,
-              "headers": {
-                "Origin": "https://pl.matchlivehd.com"
               }
             },
             {
@@ -80,37 +44,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
-            },
-            {
-              "channel_name": "متعدد",
-              "url": "https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 6
-            },
-            {
-              "channel_name": "الفجر 1",
-              "url": "http://assets.pushyourcss2.world/hls/12d496399aed8a1ad77851f8bf62270c5810c0fa47a9479c7c9bfeca4d967f06.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "alktlin12",
-              "order": 7
-            },
-            {
-              "channel_name": "الوان 1",
-              "url": "http://assets.pushyourcss2.world/hls/804ac95aa6cba8edbdc541090325ec839732b32da4bded811873bcc1cd00438f.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "alktlin12",
-              "order": 8
+              "order": 2
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
