@@ -239,46 +239,6 @@
               }
             },
             {
-              "channel_name": "beIN CONNECT",
-              "url": "https://s1.beinconnect.us/index.php?hls=BEIN-4.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 2
-            },
-            {
-              "channel_name": "اوسكار",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1343.css?token=aEl6ZmlnNjZoMlVScHJ0",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "ريو",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1343.css?x=/hls/&token=VFJJRU5WdDAwbWpKeENW",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 4
-            },
-            {
-              "channel_name": "ريدز",
-              "url": "https://sport.redstv-yahaydev.workers.dev/live/reds4.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
-            },
-            {
               "channel_name": "الفجر 4",
               "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=92",
               "logo_url": "",
@@ -286,7 +246,7 @@
               "drm_key": "",
               "user_agent": "stv2026",
               "referer": "",
-              "order": 6,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -299,17 +259,20 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 7
+              "order": 3
             },
             {
-              "channel_name": "GOOD",
-              "url": "http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_4_hd/mono.ts.m3u8",
+              "channel_name": "AY4",
+              "url": "https://scorezone.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=0",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 4,
+              "headers": {
+                "Proxy": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
