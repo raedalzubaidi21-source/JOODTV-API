@@ -769,6 +769,19 @@
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
+        },
+        {
+          "channel_name": "TOD 6",
+          "url": "https://smarter.thmanyah-ass.site/live/ch6/b4cebef1d4e946e08326395fd833ac97.1795204496.1797796496.2.75d6a1b92b414991270dfe116477ad8fff0b494135a30fa4b7ee212beb6fed72/master.css",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+          "referer": "",
+          "order": 3,
+          "headers": {
+            "Origin": "https://player.majedfiles.site"
+          }
         }
       ],
       "sub_categories": [],
