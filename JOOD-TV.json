@@ -289,6 +289,19 @@
               "headers": {
                 "Proxy": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer"
               }
+            },
+            {
+              "channel_name": "K-D",
+              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/113.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
+              "referer": "",
+              "order": 5,
+              "headers": {
+                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
