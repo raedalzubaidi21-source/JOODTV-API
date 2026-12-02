@@ -14,6 +14,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "Tod",
+              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "Origin": "https://player.majedfiles.site"
+              }
+            },
+            {
               "channel_name": "كويك نت 1",
               "url": "http://45.67.56.78/Sport1/index.m3u8",
               "logo_url": "",
@@ -21,7 +34,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "سوبر 1",
@@ -31,7 +44,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -44,7 +57,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "K-D",
@@ -54,7 +67,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "Cookie": "GAESA=CrIBMDBlOGE0MDhiZDk5NzE1NTVhMTBjOTg3ZTRiZjljYWIwZDQ2YjBmYmVhZTc4ZWQ5N2Y2MDAzYjNjOWMzMGJmYWUxMGFjODA5NzBkNTNjNGU2MmU3OWZkZGVkMzg3MWFjYzdhMmEzNGRmOTQxMjcxNDc5YTM2YmY5MGYyYzdhMDFjYmVlYjYzZTE5MWEwNmI4ZWVhMjQwYzgzYTU1NDg3YjUwZTc4NmZhNTI5NzFlYTQ5MBDej_ugozQ"
               }
@@ -67,7 +80,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             },
             {
               "channel_name": "RI1",
@@ -77,7 +90,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "https://watch.saveallcss.shop/",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "Cookie": "ot=itpg41k.sXDUzJk5Zt7dEhi45Dju_5rY9nI.gybJGpE6zXae96frsTgWvB6J1j7.DvAPpzzni0iNS7Ibz3Xw-SyRtjL.OKH2BHDQuAG4uNDGjoKAtEDDZX-.r205800.2Z-OABm6-NvaMZQYnvA0gvgiYbR"
               }
@@ -90,7 +103,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 6,
+              "order": 7,
               "headers": {
                 "Origin": "https://912acsss8af382.siiir.online"
               }
@@ -103,7 +116,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://v1.sisi20.top/sw.js",
-              "order": 7
+              "order": 8
             },
             {
               "channel_name": "LIVE-K",
@@ -113,7 +126,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://pl.matchlivehd.com/",
-              "order": 8,
+              "order": 9,
               "headers": {
                 "Origin": "https://pl.matchlivehd.com"
               }
@@ -126,7 +139,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 9
+              "order": 10
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
