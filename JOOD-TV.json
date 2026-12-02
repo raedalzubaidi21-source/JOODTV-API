@@ -37,16 +37,6 @@
               }
             },
             {
-              "channel_name": "ريدز 1",
-              "url": "https://sport.redstv-yahaydev.workers.dev/live/reds1.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 2
-            },
-            {
               "channel_name": "AY1",
               "url": "https://scorezone.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=23&si=1",
               "logo_url": "",
@@ -54,7 +44,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
-              "order": 3
+              "order": 2
             },
             {
               "channel_name": "K-D",
@@ -64,10 +54,20 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "Cookie": "GAESA=CrIBMDBlOGE0MDhiZDk5NzE1NTVhMTBjOTg3ZTRiZjljYWIwZDQ2YjBmYmVhZTc4ZWQ5N2Y2MDAzYjNjOWMzMGJmYWUxMGFjODA5NzBkNTNjNGU2MmU3OWZkZGVkMzg3MWFjYzdhMmEzNGRmOTQxMjcxNDc5YTM2YmY5MGYyYzdhMDFjYmVlYjYzZTE5MWEwNmI4ZWVhMjQwYzgzYTU1NDg3YjUwZTc4NmZhNTI5NzFlYTQ5MBDej_ugozQ"
               }
+            },
+            {
+              "channel_name": "ريدز 1",
+              "url": "https://sport.redstv-yahaydev.workers.dev/live/reds1.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
