@@ -719,42 +719,16 @@
       "category_name": "TOD",
       "channels": [
         {
-          "channel_name": "TOD 1",
-          "url": "https://smarter.majedfiles.site/live/ch1/v1.1795968173.2.60d0fb5177a3deeaa3e26e6405253662.19ccc2bbabc5097b/master.css",
+          "channel_name": "Tod 1",
+          "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
           "logo_url": "",
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-          "referer": "https://player.majedfiles.site/",
+          "referer": "",
           "order": 0,
           "headers": {
             "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "channel_name": "TOD 2",
-          "url": "https://smarter.majedfiles.site/live/ch2/v1.1795976059.2.4de1557b94d0b6dcffa6df0c1db95248.19a31096062ec3bf/master.css",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-          "referer": "https://player.majedfiles.site/",
-          "order": 1,
-          "headers": {
-            "Origin": "https://player.majedfiles.site"
-          }
-        },
-        {
-          "channel_name": "TOD 2-2",
-          "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "stvnew2026",
-          "referer": "",
-          "order": 2,
-          "headers": {
-            "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
           }
         }
       ],
