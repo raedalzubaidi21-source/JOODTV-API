@@ -55,6 +55,19 @@
               "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
               "order": 3
+            },
+            {
+              "channel_name": "KD",
+              "url": "https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein1-720p.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
+              "referer": "",
+              "order": 4,
+              "headers": {
+                "Cookie": "GAESA=CrABMDBlOGE0MDhiZGRlOGVhN2M1NTNkZTcxZjAzMGNmMDUzZTJiOTU1OGFjM2VlOTU2ZWQyNGExMThmMDQ0NDc3YzBlNThiNjUzMTAxZTJhOTM1OGZhM2IwOWJjODg1M2JmYTFlNTc0YWE1ZTA2MDNkY2I3YzM0MzhhZjQ4NTk5MjY0N2I1OTEwOTRiZDBjYmM4YjA3ODM4N2JlNmMzODczMGFhOTczZWFjYTc4Y2E0NWUQy6zRoKM0"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
