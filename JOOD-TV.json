@@ -94,6 +94,16 @@
               "headers": {
                 "Origin": "https://912acsss8af382.siiir.online"
               }
+            },
+            {
+              "channel_name": "YA-TV",
+              "url": "https://v1.sisi20.top/broadcast/wMtcasFXpcfvwHxC1JC2OQ/1796236368/1796236107/1/bein101.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://v1.sisi20.top/sw.js",
+              "order": 7
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
