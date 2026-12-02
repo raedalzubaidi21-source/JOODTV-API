@@ -1178,6 +1178,7 @@
           "referer": "https://max11.maxcontentpcios.shop/",
           "order": 1,
           "headers": {
+            "Origin": "https://max11.maxcontentpcios.shop",
             "Host": "max11.maxcontentpcios.shop"
           }
         },
