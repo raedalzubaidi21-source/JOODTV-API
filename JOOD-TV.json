@@ -334,36 +334,6 @@
               }
             },
             {
-              "channel_name": "beIN CONNECT",
-              "url": "https://s1.beinconnect.us/index.php?hls=BEIN-5.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
-              "referer": "https://x.com/",
-              "order": 2
-            },
-            {
-              "channel_name": "اوسكار",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1571.css?token=WTNpbUUxWGh3bjJZSzFq",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "ريو",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1571.css?x=/hls/&token=bkpLd0J6WGl6eHFKYnFh",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 4
-            },
-            {
               "channel_name": "ريدز",
               "url": "https://sport.redstv-yahaydev.workers.dev/live/reds5.m3u8",
               "logo_url": "",
@@ -371,7 +341,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
+              "order": 2
             },
             {
               "channel_name": "الفجر 5",
@@ -381,7 +351,7 @@
               "drm_key": "",
               "user_agent": "stv2026",
               "referer": "",
-              "order": 6,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -394,17 +364,20 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 7
+              "order": 4
             },
             {
-              "channel_name": "GOOD",
-              "url": "http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_5_hd/mono.ts.m3u8",
+              "channel_name": "K-D",
+              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/114.m3u8",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
               "referer": "",
-              "order": 8
+              "order": 5,
+              "headers": {
+                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
