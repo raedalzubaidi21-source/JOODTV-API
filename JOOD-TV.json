@@ -27,14 +27,40 @@
               }
             },
             {
-              "channel_name": "كويك نت 1",
-              "url": "http://45.67.56.78/Sport1/index.m3u8",
+              "channel_name": "Tod 1 s2",
+              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 1,
+              "headers": {
+                "Origin": "https://player.majedfiles.site"
+              }
+            },
+            {
+              "channel_name": "Sir-TV",
+              "url": "https://65ddcb63cafd3.livekooravip.com/kooora/6f86bdcseds02ss00s01sddsxmax1sss1_tvv?ts=1796232481&nonce=cwpWp29&token=c416ef15d86b87ae1cbf5bd52763b9cd&sid=c425b362f41840118e11601393ac95b5",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 2,
+              "headers": {
+                "Origin": "https://912acsss8af382.siiir.online"
+              }
+            },
+            {
+              "channel_name": "kora-City",
+              "url": "https://ec.koooracity.press/core2.m3u8",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 1
+              "order": 3
             },
             {
               "channel_name": "سوبر 1",
@@ -44,7 +70,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -57,7 +83,53 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
-              "order": 3
+              "order": 5
+            },
+            {
+              "channel_name": "LIVE-K",
+              "url": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://pl.matchlivehd.com/",
+              "order": 6,
+              "headers": {
+                "Origin": "https://pl.matchlivehd.com"
+              }
+            },
+            {
+              "channel_name": "YA-TV",
+              "url": "https://v1.sisi20.top/broadcast/wMtcasFXpcfvwHxC1JC2OQ/1796236368/1796236107/1/bein101.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://v1.sisi20.top/sw.js",
+              "order": 7
+            },
+            {
+              "channel_name": "RI1",
+              "url": "https://watch.saveallcss.shop/t/tpr81k/sjl6_QoA83-BHegDo09HVHa38B-/xui/assets/5Uny23RmfpBQAF1cglsdasdsaEYYyzW0p/S5xjpGZnflZVuuOt91yt29F5VU/1316.css",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "OSCARTV2021",
+              "referer": "https://watch.saveallcss.shop/",
+              "order": 8,
+              "headers": {
+                "Cookie": "ot=itpg41k.sXDUzJk5Zt7dEhi45Dju_5rY9nI.gybJGpE6zXae96frsTgWvB6J1j7.DvAPpzzni0iNS7Ibz3Xw-SyRtjL.OKH2BHDQuAG4uNDGjoKAtEDDZX-.r205800.2Z-OABm6-NvaMZQYnvA0gvgiYbR"
+              }
+            },
+            {
+              "channel_name": "كويك نت 1",
+              "url": "http://45.67.56.78/Sport1/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 9
             },
             {
               "channel_name": "K-D",
@@ -67,7 +139,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
               "referer": "",
-              "order": 4,
+              "order": 10,
               "headers": {
                 "Cookie": "GAESA=CrIBMDBlOGE0MDhiZDk5NzE1NTVhMTBjOTg3ZTRiZjljYWIwZDQ2YjBmYmVhZTc4ZWQ5N2Y2MDAzYjNjOWMzMGJmYWUxMGFjODA5NzBkNTNjNGU2MmU3OWZkZGVkMzg3MWFjYzdhMmEzNGRmOTQxMjcxNDc5YTM2YmY5MGYyYzdhMDFjYmVlYjYzZTE5MWEwNmI4ZWVhMjQwYzgzYTU1NDg3YjUwZTc4NmZhNTI5NzFlYTQ5MBDej_ugozQ"
               }
@@ -80,66 +152,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
-            },
-            {
-              "channel_name": "RI1",
-              "url": "https://watch.saveallcss.shop/t/tpr81k/sjl6_QoA83-BHegDo09HVHa38B-/xui/assets/5Uny23RmfpBQAF1cglsdasdsaEYYyzW0p/S5xjpGZnflZVuuOt91yt29F5VU/1316.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "https://watch.saveallcss.shop/",
-              "order": 6,
-              "headers": {
-                "Cookie": "ot=itpg41k.sXDUzJk5Zt7dEhi45Dju_5rY9nI.gybJGpE6zXae96frsTgWvB6J1j7.DvAPpzzni0iNS7Ibz3Xw-SyRtjL.OKH2BHDQuAG4uNDGjoKAtEDDZX-.r205800.2Z-OABm6-NvaMZQYnvA0gvgiYbR"
-              }
-            },
-            {
-              "channel_name": "Sir-TV",
-              "url": "https://65ddcb63cafd3.livekooravip.com/kooora/6f86bdcseds02ss00s01sddsxmax1sss1_tvv?ts=1796232481&nonce=cwpWp29&token=c416ef15d86b87ae1cbf5bd52763b9cd&sid=c425b362f41840118e11601393ac95b5",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
-              "order": 7,
-              "headers": {
-                "Origin": "https://912acsss8af382.siiir.online"
-              }
-            },
-            {
-              "channel_name": "YA-TV",
-              "url": "https://v1.sisi20.top/broadcast/wMtcasFXpcfvwHxC1JC2OQ/1796236368/1796236107/1/bein101.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://v1.sisi20.top/sw.js",
-              "order": 8
-            },
-            {
-              "channel_name": "LIVE-K",
-              "url": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 9,
-              "headers": {
-                "Origin": "https://pl.matchlivehd.com"
-              }
-            },
-            {
-              "channel_name": "kora-City",
-              "url": "https://ec.koooracity.press/core2.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 10
+              "order": 11
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -727,6 +740,19 @@
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
           "referer": "",
           "order": 0,
+          "headers": {
+            "Origin": "https://player.majedfiles.site"
+          }
+        },
+        {
+          "channel_name": "Tod 1 s2",
+          "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referer": "",
+          "order": 1,
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
