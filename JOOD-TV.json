@@ -140,6 +140,19 @@
               "user_agent": "",
               "referer": "",
               "order": 10
+            },
+            {
+              "channel_name": "الوان 1",
+              "url": "https://players.kora-images.online/visuals/3vqgga4hw0/a9emgb/30f2c8arma6fvfrv",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://kooranews24.live/",
+              "order": 11,
+              "headers": {
+                "Origin": "https://kooranews24.live"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
