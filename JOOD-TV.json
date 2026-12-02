@@ -166,19 +166,6 @@
               "order": 0
             },
             {
-              "channel_name": "TOD 3",
-              "url": "https://smarter.majedfiles.site/live/ch3/v1.1795643075.2.548f253db75ed1ec6bf9a3cc07997a9b.bab56ecee6afb124/master.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
-              "order": 1,
-              "headers": {
-                "Origin": "https://player.majedfiles.site"
-              }
-            },
-            {
               "channel_name": "سوبر 3",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv3",
               "logo_url": "",
@@ -186,20 +173,33 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 1,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
             },
             {
-              "channel_name": "ريو 3",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1334.css?x=/hls/&token=VXF2Vld4QnBuRWNzanln",
+              "channel_name": "AY3",
+              "url": "https://scorezone.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=1",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "OSCARTV2021",
+              "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
-              "order": 3
+              "order": 2
+            },
+            {
+              "channel_name": "K-D",
+              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/112.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
+              "referer": "",
+              "order": 3,
+              "headers": {
+                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
+              }
             },
             {
               "channel_name": "ريدز 3",
@@ -222,29 +222,6 @@
               "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "AY3",
-              "url": "https://scorezone.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=1&si=1",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
-              "referer": "",
-              "order": 6
-            },
-            {
-              "channel_name": "K-D",
-              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/112.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
-              "referer": "",
-              "order": 7,
-              "headers": {
-                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
               }
             }
           ],
