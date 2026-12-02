@@ -153,6 +153,16 @@
               "headers": {
                 "Origin": "https://kooranews24.live"
               }
+            },
+            {
+              "channel_name": "be1",
+              "url": "https://ylp.akhbarnewscdn.store/cdn/live3/master.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 12
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
