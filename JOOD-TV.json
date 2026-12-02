@@ -27,6 +27,19 @@
               }
             },
             {
+              "channel_name": "TOD 2",
+              "url": "https://mejarhosting.store/hdntl=exp=1796257183~acl=%2Fr2s%2Fcba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71%2F*~id=252760b8-f9cc-4748-b4ce-79b75e9800f3~data=hdntl,aXA9MTg4LjcyLjQ2LjExNixjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PTcxNDc3ZjRiNjQzOCx1YT00Y2VhYmJlODNlMGEscGtnPXVmcmVl~hmac=d07cdc9da8c5fb61ed07e4998660f4a4888245e8032c73565fb53539670713c1/r2s/cba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71/master.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "https://milanotv.cfd/",
+              "order": 1,
+              "headers": {
+                "Origin": "https://milanotv.cfd"
+              }
+            },
+            {
               "channel_name": "Sir-TV",
               "url": "https://65ddcb63cafd3.livekooravip.com/kooora/6f86bdcseds02ss00s01sddsxmax1sss1_tvv?ts=1796232481&nonce=cwpWp29&token=c416ef15d86b87ae1cbf5bd52763b9cd&sid=c425b362f41840118e11601393ac95b5",
               "logo_url": "",
@@ -34,7 +47,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "Origin": "https://912acsss8af382.siiir.online"
               }
@@ -47,7 +60,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "AY1",
@@ -57,7 +70,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "LIVE-K",
@@ -67,7 +80,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://pl.matchlivehd.com/",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "Origin": "https://pl.matchlivehd.com"
               }
@@ -80,7 +93,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://v1.sisi20.top/sw.js",
-              "order": 5
+              "order": 6
             },
             {
               "channel_name": "RI1",
@@ -90,7 +103,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "https://watch.saveallcss.shop/",
-              "order": 6,
+              "order": 7,
               "headers": {
                 "Cookie": "ot=itpg41k.sXDUzJk5Zt7dEhi45Dju_5rY9nI.gybJGpE6zXae96frsTgWvB6J1j7.DvAPpzzni0iNS7Ibz3Xw-SyRtjL.OKH2BHDQuAG4uNDGjoKAtEDDZX-.r205800.2Z-OABm6-NvaMZQYnvA0gvgiYbR"
               }
@@ -103,7 +116,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
               "referer": "",
-              "order": 7,
+              "order": 8,
               "headers": {
                 "Cookie": "GAESA=CrIBMDBlOGE0MDhiZDk5NzE1NTVhMTBjOTg3ZTRiZjljYWIwZDQ2YjBmYmVhZTc4ZWQ5N2Y2MDAzYjNjOWMzMGJmYWUxMGFjODA5NzBkNTNjNGU2MmU3OWZkZGVkMzg3MWFjYzdhMmEzNGRmOTQxMjcxNDc5YTM2YmY5MGYyYzdhMDFjYmVlYjYzZTE5MWEwNmI4ZWVhMjQwYzgzYTU1NDg3YjUwZTc4NmZhNTI5NzFlYTQ5MBDej_ugozQ"
               }
@@ -116,7 +129,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 9
             },
             {
               "channel_name": "سوبر 1",
@@ -126,7 +139,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 9,
+              "order": 10,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -139,20 +152,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 10
-            },
-            {
-              "channel_name": "TOD 2",
-              "url": "https://mejarhosting.store/hdntl=exp=1796257183~acl=%2Fr2s%2Fcba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71%2F*~id=252760b8-f9cc-4748-b4ce-79b75e9800f3~data=hdntl,aXA9MTg4LjcyLjQ2LjExNixjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PTcxNDc3ZjRiNjQzOCx1YT00Y2VhYmJlODNlMGEscGtnPXVmcmVl~hmac=d07cdc9da8c5fb61ed07e4998660f4a4888245e8032c73565fb53539670713c1/r2s/cba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71/master.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://milanotv.cfd/",
-              "order": 11,
-              "headers": {
-                "Origin": "https://milanotv.cfd"
-              }
+              "order": 11
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
