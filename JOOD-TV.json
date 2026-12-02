@@ -68,6 +68,19 @@
               "user_agent": "",
               "referer": "",
               "order": 4
+            },
+            {
+              "channel_name": "RA1",
+              "url": "https://watch.saveallcss.shop/t/tpr81k/sjl6_QoA83-BHegDo09HVHa38B-/xui/assets/5Uny23RmfpBQAF1cglsdasdsaEYYyzW0p/S5xjpGZnflZVuuOt91yt29F5VU/1316.css",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "OSCARTV2021",
+              "referer": "https://watch.saveallcss.shop/",
+              "order": 5,
+              "headers": {
+                "Cookie": "ot=itpg41k.sXDUzJk5Zt7dEhi45Dju_5rY9nI.gybJGpE6zXae96frsTgWvB6J1j7.DvAPpzzni0iNS7Ibz3Xw-SyRtjL.OKH2BHDQuAG4uNDGjoKAtEDDZX-.r205800.2Z-OABm6-NvaMZQYnvA0gvgiYbR"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
