@@ -24,6 +24,16 @@
               "order": 0
             },
             {
+              "channel_name": "OS1",
+              "url": "https://css.searchforcssnow.shop/assets/res2/java2/900250.css?x=/hls",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "OSCARTV2021",
+              "referer": "https://css.searchforcssnow.shop/",
+              "order": 1
+            },
+            {
               "channel_name": "Tod",
               "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
@@ -31,35 +41,9 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 1,
-              "headers": {
-                "Origin": "https://player.majedfiles.site"
-              }
-            },
-            {
-              "channel_name": "TOD 2",
-              "url": "https://mejarhosting.store/hdntl=exp=1796264870~acl=%2Fr2s%2Fcba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71%2F*~id=f3938d64-38b7-4385-af59-905f74d78495~data=hdntl,aXA9MTg4LjcyLjQ2LjE4MSxjYz1JUSxhdWQ9ZnJlZSx1aWQ9dTE1OTYsbWF4PTEsZGV2PWNlYWFkNGViMGNkYSx1YT00ZjRmMDMyNDA3N2MscGtnPXVmcmVl~hmac=45cdc3294bca9527429483217d65db47b5740896d3c91d45d11c6f8750e2bd96/r2s/cba2461f28a72f94d5e0b06836f4134c4c3cfbc6593d55b74c98de73aee2d14e04b4c379b772cc492e6b1421322716edb67aa4d6085e04f816c80319abf05e71/540p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://milanotv.cfd/",
               "order": 2,
               "headers": {
-                "Origin": "https://milanotv.cfd"
-              }
-            },
-            {
-              "channel_name": "LIVE-K",
-              "url": "https://k3.baranewssumsel.online/hls/kora1/480p/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://pl.matchlivehd.com/",
-              "order": 3,
-              "headers": {
-                "Origin": "https://pl.matchlivehd.com"
+                "Origin": "https://player.majedfiles.site"
               }
             },
             {
@@ -70,7 +54,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -83,17 +67,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
-            },
-            {
-              "channel_name": "OS1",
-              "url": "https://css.searchforcssnow.shop/assets/res2/java2/900250.css?x=/hls",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "https://css.searchforcssnow.shop/",
-              "order": 6
+              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
