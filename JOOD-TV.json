@@ -260,8 +260,8 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
-              "channel_name": "كويك نت",
-              "url": "http://45.67.56.78/Sport5/index.m3u8",
+              "channel_name": "الاسطورة",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4119.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
@@ -293,6 +293,16 @@
               }
             },
             {
+              "channel_name": "كويك نت",
+              "url": "http://45.67.56.78/Sport5/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 3
+            },
+            {
               "channel_name": "ريدز",
               "url": "https://sport.redstv-yahaydev.workers.dev/live/reds5.m3u8",
               "logo_url": "",
@@ -300,7 +310,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
