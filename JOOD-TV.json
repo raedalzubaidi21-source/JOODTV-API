@@ -832,6 +832,19 @@
       "category_logo": "https://up6.cc/2026/11/179440052108672.jpg",
       "channels": [
         {
+          "channel_name": "*ستارز بلي 1",
+          "url": "https://sps1.starzplayarabia.com/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd",
+          "logo_url": "https://up6.cc/2026/11/179440052108672.jpg",
+          "drm_id": "b253c726c24c7c94a3ddf9b1907e2c76",
+          "drm_key": "097963d6ad73c3d712a104981de0ed42",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+          "referer": "https://starzplay.com/",
+          "order": 0,
+          "headers": {
+            "Origin": "https://starzplay.com"
+          }
+        },
+        {
           "channel_name": "STARZPLAY 1",
           "url": "https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/ADSP1/wv-pr/manifest.mpd",
           "logo_url": "https://up6.cc/2026/11/179440052108672.jpg",
@@ -839,7 +852,7 @@
           "drm_key": "2c8b7198563527e524d66628c092ef1f",
           "user_agent": "",
           "referer": "",
-          "order": 0
+          "order": 1
         },
         {
           "channel_name": "STARZPLAY 2",
@@ -849,7 +862,7 @@
           "drm_key": "55e5fe489e9c18f6c979c3126d4bcfed",
           "user_agent": "",
           "referer": "",
-          "order": 1
+          "order": 2
         },
         {
           "channel_name": "STARZPLAY 3",
@@ -859,7 +872,7 @@
           "drm_key": "f4bef9f080f4a3a52dd55d5c3b8b81e2",
           "user_agent": "",
           "referer": "",
-          "order": 2
+          "order": 3
         },
         {
           "channel_name": "AD SPORTS 1",
@@ -869,7 +882,7 @@
           "drm_key": "3911049bf0e342e70e0fba2cba6aa628",
           "user_agent": "",
           "referer": "",
-          "order": 3
+          "order": 4
         },
         {
           "channel_name": "AD SPORTS 2",
@@ -879,7 +892,7 @@
           "drm_key": "5b4c9115617286036232fbb0d583a651",
           "user_agent": "",
           "referer": "",
-          "order": 4
+          "order": 5
         },
         {
           "channel_name": "SHASHA SPORTS 1",
@@ -889,7 +902,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 5
+          "order": 6
         },
         {
           "channel_name": "STARZ CINEMA",
@@ -899,7 +912,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 6
+          "order": 7
         },
         {
           "channel_name": "STARZ THRILLER",
@@ -909,20 +922,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 7
-        },
-        {
-          "channel_name": "تجريبي*",
-          "url": "https://sps1.starzplayarabia.com/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd",
-          "logo_url": "https://up6.cc/2026/11/179440052108672.jpg",
-          "drm_id": "b253c726c24c7c94a3ddf9b1907e2c76",
-          "drm_key": "097963d6ad73c3d712a104981de0ed42",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
-          "referer": "https://starzplay.com/",
-          "order": 8,
-          "headers": {
-            "Origin": "https://starzplay.com"
-          }
+          "order": 8
         }
       ],
       "image": "https://up6.cc/2026/11/179440052108672.jpg"
