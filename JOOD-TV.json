@@ -1230,40 +1230,6 @@
           "user_agent": "",
           "referer": "",
           "order": 6
-        },
-        {
-          "channel_name": "TEST 1",
-          "url": "https://abody.optikl.ink/osa/main.php?id=4128&cat=333",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
-          "referer": "https://www.w2.maziikaaaaa.shop/",
-          "order": 7,
-          "headers": {
-            "X-Powered-By": "PleskLin",
-            "Sec-Fetch-Site": "cross-site"
-          }
-        },
-        {
-          "channel_name": "زاخو سبورت *",
-          "url": "http://cf.aakj.me/live/f75a349a076e/e556583dad/268213.m3u8",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "VLC/3.0.25 LibVLC/3.0.25",
-          "referer": "http://cf.aakj.me/live/",
-          "order": 8
-        },
-        {
-          "channel_name": "دهوك سبورت ويب",
-          "url": "http://gazal-net2.xyz:8080//live/0566084413/1394394776132208/358226.ts",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "VLC/3.0.25 LibVLC/3.0.25",
-          "referer": "http://cf.aakj.me/live/",
-          "order": 9
         }
       ],
       "image": "https://l.top4top.io/p_3969ueimk0.jpeg"
