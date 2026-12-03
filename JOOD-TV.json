@@ -1175,11 +1175,10 @@
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "referer": "https://max11.maxcontentpcios.shop/",
+          "referer": "",
           "order": 1,
           "headers": {
-            "Origin": "https://max11.maxcontentpcios.shop",
-            "Host": "max11.maxcontentpcios.shop"
+            "Origin": "https://max11.maxcontentpcios.shop"
           }
         },
         {
