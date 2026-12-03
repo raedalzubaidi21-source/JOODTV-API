@@ -1178,8 +1178,7 @@
           "referer": "",
           "order": 1,
           "headers": {
-            "Origin": "https://li0.highperformanceconnect.shop",
-            ":scheme": "https"
+            "Origin": "https://li0.highperformanceconnect.shop"
           }
         },
         {
