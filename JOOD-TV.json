@@ -233,17 +233,14 @@
               }
             },
             {
-              "channel_name": "AY4",
-              "url": "https://scorezone.fun/api/stream/live/sports/play.m3u8?r=1&cat=bein&ci=2&si=0",
-              "logo_url": "",
+              "channel_name": "الوان 4",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/156591.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
+              "logo_url": "https://up6.cc/2026/11/17949549534011.jpg",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "",
-              "referer": "",
-              "order": 2,
-              "headers": {
-                "Proxy": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36&Referer"
-              }
+              "referer": "alktlin12",
+              "order": 2
             },
             {
               "channel_name": "كويك نت",
@@ -254,42 +251,6 @@
               "user_agent": "",
               "referer": "",
               "order": 3
-            },
-            {
-              "channel_name": "K-D",
-              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/113.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
-              "referer": "",
-              "order": 4,
-              "headers": {
-                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
-              }
-            },
-            {
-              "channel_name": "الفجر 4",
-              "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=92",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "stv2026",
-              "referer": "",
-              "order": 5,
-              "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "الوان 4",
-              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/156591.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
-              "logo_url": "https://up6.cc/2026/11/17949549534011.jpg",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "alktlin12",
-              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
