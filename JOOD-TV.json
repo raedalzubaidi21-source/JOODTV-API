@@ -270,6 +270,16 @@
               "order": 0
             },
             {
+              "channel_name": "الوان 5",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/156592.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
+              "logo_url": "https://up6.cc/2026/11/17949549534011.jpg",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "alktlin12",
+              "order": 1
+            },
+            {
               "channel_name": "سوبر",
               "url": "https://super-tv-api.stvl.workers.dev/api/play.m3u8?id=b5_SD",
               "logo_url": "",
@@ -277,7 +287,7 @@
               "drm_key": "",
               "user_agent": "stv2026",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -290,43 +300,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
-            },
-            {
-              "channel_name": "الفجر 5",
-              "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=93",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "stv2026",
-              "referer": "",
-              "order": 3,
-              "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "K-D",
-              "url": "https://ameditv.ai.studio/api/proxy?url=http://xtreamutv.org:80/live/pvVrD1gEuh/Wty1TYowId/114.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0&Referer",
-              "referer": "",
-              "order": 4,
-              "headers": {
-                "Cookie": "GAESA=CrIBMDBlOGE0MDhiZGQ2NTUxMzBmZDEyYmNiM2E2MDkzNDdkODRjNWVmMDY5NzMyYjMxNmMxNTI4MWQ2MTY2YTA4ZDE1NGUxOTA2ZjRlNzI1OWIzNzNlN2FlMDg0ODQ2MjM3ZjMzNTQ0MTE4ZTViYjE5YWJjZDJlMmE1NWUwM2JlOWZjNjJkNGVhNWEzYmI5MmI3MTIyMzZhZmJiYTVjZTBmMDk4NjYzZWFmZWE2ZjE2ODk4YhC_wqKhozQ"
-              }
-            },
-            {
-              "channel_name": "الوان 5",
-              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/156592.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
-              "logo_url": "https://up6.cc/2026/11/17949549534011.jpg",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "alktlin12",
-              "order": 5
+              "order": 3
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
