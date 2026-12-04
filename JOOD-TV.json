@@ -2377,6 +2377,16 @@
           "user_agent": "",
           "referer": "",
           "order": 32
+        },
+        {
+          "channel_name": "الشرق ديسكفري",
+          "url": "https://d3d0wud83gg5fv.cloudfront.net/v1/master/065e37dd36f6dc7043679a61592f17340f3617b6/bitmovin-prod-live-apps-hls-prerolls/live/bitmovin-asharq-discovery/751044ed3266e6ad94ace449b25212e0/index.m3u8?aws.sessionId=fe66b214-c1b0-4927-855c-687b2d851495",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 33
         }
       ]
     },
