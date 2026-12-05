@@ -41,7 +41,10 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "https://css.searchforcssnow.shop/",
-              "order": 2
+              "order": 2,
+              "headers": {
+                "Icy-MetaData": "1"
+              }
             },
             {
               "channel_name": "Tod",
