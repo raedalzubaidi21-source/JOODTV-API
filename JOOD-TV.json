@@ -34,6 +34,16 @@
               "order": 1
             },
             {
+              "channel_name": "OS1",
+              "url": "https://mq3i3ofc0kdb8r6tqy5wkl2rot393u.fetchstylelib.shop/assets/res2/java2/900251.css?t=eyJzaWQiOjkwMDI1MSwiZXhwIjoxNzk2NTA3NzAyLCJkaWQiOiJmMWRiOGNmZmI3MjFlOWRmYjg1YzFlZTgifQ.3bZyzUGDcay753ouGMpJ3xjWWto",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "OSCARTV2021",
+              "referer": "https://css.searchforcssnow.shop/",
+              "order": 2
+            },
+            {
               "channel_name": "Tod",
               "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
@@ -41,7 +51,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 2,
+              "order": 3,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -54,7 +64,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "سوبر 1",
@@ -64,20 +74,10 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
-            },
-            {
-              "channel_name": "OS1",
-              "url": "https://css.searchforcssnow.shop/assets/res2/java2/900250.css?x=/hls",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "https://css.searchforcssnow.shop/",
-              "order": 5
             },
             {
               "channel_name": "كويك نت 1",
