@@ -34,19 +34,6 @@
               "order": 1
             },
             {
-              "channel_name": "تـــــــود",
-              "url": "https://mejarhosting.store/hdntl=exp=1796504003~acl=%2Fr2s%2F31e1ead0807a42474e1ae6b30b4c05a945658171aa78efb469a409000ba52ca730e59dabb81dda14ed6024220d9f808f09e04862c1f3f5813e2e65ebed4d3ab4%2F*~id=3a1957ed-d392-4f6a-bc13-7acb91bc9c63~data=hdntl,aXA9MTIyLjEwMi4xMTkuNTEsY2M9SVEsYXVkPWZyZWUsdWlkPXUxNTk2LG1heD0xLGRldj03MTQ3N2Y0YjY0MzgsdWE9NGNlYWJiZTgzZTBhLHBrZz11ZnJlZQ~hmac=ccdede519d48f1ac0b09864a61d8fe7a82466f2c9bc7abee05aee10c68ebdc37/r2s/31e1ead0807a42474e1ae6b30b4c05a945658171aa78efb469a409000ba52ca730e59dabb81dda14ed6024220d9f808f09e04862c1f3f5813e2e65ebed4d3ab4/master.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "https://milanotv.cfd/",
-              "order": 2,
-              "headers": {
-                "Origin": "https://milanotv.cfd"
-              }
-            },
-            {
               "channel_name": "Tod",
               "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
@@ -54,7 +41,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 3,
+              "order": 2,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -67,7 +54,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 3
             },
             {
               "channel_name": "سوبر 1",
@@ -77,7 +64,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 5,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -90,7 +77,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "https://css.searchforcssnow.shop/",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "كويك نت 1",
@@ -100,7 +87,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 7
+              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
