@@ -629,6 +629,19 @@
           }
         },
         {
+          "channel_name": "TOD 3",
+          "url": "https://smarter.majedfiles.site/live/ch3/v1.1796498669.2.5258f8923db0732e2c742e2d4ba461ec.e96c4093155fa957/master.css",
+          "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+          "referer": "",
+          "order": 2,
+          "headers": {
+            "Origin": "https://player.majedfiles.site"
+          }
+        },
+        {
           "channel_name": "TOD 4",
           "url": "https://smarter.thmanyah-ass.site/live/ch4/f967560d9b7646049da7c56c96d7374d.1795464699.1798056699.2.810e5d327fb0ee3d57d2b40ef09d49d6d368efa8d1767f0e5bc3476a96251d7a/master.css",
           "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
@@ -636,7 +649,7 @@
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
           "referer": "",
-          "order": 2,
+          "order": 3,
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
@@ -649,7 +662,7 @@
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
           "referer": "",
-          "order": 3,
+          "order": 4,
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
