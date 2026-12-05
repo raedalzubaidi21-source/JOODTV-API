@@ -24,16 +24,6 @@
               "order": 0
             },
             {
-              "channel_name": "OS1",
-              "url": "https://css.searchforcssnow.shop/assets/res2/java2/900250.css?x=/hls",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "https://css.searchforcssnow.shop/",
-              "order": 1
-            },
-            {
               "channel_name": "YAC-1",
               "url": "https://best.armany-redi.download/live/918454578001/index.m3u8",
               "logo_url": "",
@@ -41,7 +31,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
+              "order": 1
             },
             {
               "channel_name": "تـــــــود",
@@ -51,7 +41,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "https://milanotv.cfd/",
-              "order": 3,
+              "order": 2,
               "headers": {
                 "Origin": "https://milanotv.cfd"
               }
@@ -64,7 +54,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -77,7 +67,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 5
+              "order": 4
             },
             {
               "channel_name": "سوبر 1",
@@ -87,10 +77,20 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 6,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
+            },
+            {
+              "channel_name": "OS1",
+              "url": "https://css.searchforcssnow.shop/assets/res2/java2/900250.css?x=/hls",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "OSCARTV2021",
+              "referer": "https://css.searchforcssnow.shop/",
+              "order": 6
             },
             {
               "channel_name": "كويك نت 1",
