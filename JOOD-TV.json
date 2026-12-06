@@ -626,7 +626,7 @@
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-          "referer": "",
+          "referer": "https://player.majedfiles.site/",
           "order": 2,
           "headers": {
             "Origin": "https://player.majedfiles.site"
