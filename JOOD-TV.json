@@ -1152,23 +1152,13 @@
       "channels": [
         {
           "channel_name": "العراقية الرياضية",
-          "url": "http://assets.pushyourcss2.world/hls/010b697286714dc4cdb085e0803a9c7878db259b598f72561d20fe9254e0c542.css",
-          "logo_url": "https://up6.cc/2026/11/179427366746641.jpeg",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "",
-          "referer": "alktlin12",
-          "order": 0
-        },
-        {
-          "channel_name": "العراقية الرياضية S2",
           "url": "https://clo11.cloudapidatahostingservices.shop/adashnorm2/ktfinpfxmhsv/index.html",
           "logo_url": "https://up6.cc/2026/11/179427366746641.jpeg",
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
           "referer": "https://li0.highperformanceconnect.shop/",
-          "order": 1,
+          "order": 0,
           "headers": {
             "Origin": "https://li0.highperformanceconnect.shop"
           }
@@ -1181,7 +1171,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 2
+          "order": 1
         },
         {
           "channel_name": "*الرابعة الرياضية 1",
@@ -1191,7 +1181,7 @@
           "drm_key": "",
           "user_agent": "OndaTV/0.1 (Android)",
           "referer": "",
-          "order": 3
+          "order": 2
         },
         {
           "channel_name": "الرابعة الرياضية 2",
@@ -1201,7 +1191,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 4
+          "order": 3
         },
         {
           "channel_name": "الرابعة الرياضية +1",
@@ -1211,7 +1201,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 5
+          "order": 4
         },
         {
           "channel_name": "الرابعة الرياضية +2",
@@ -1221,7 +1211,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 6
+          "order": 5
         }
       ],
       "image": "https://l.top4top.io/p_3969ueimk0.jpeg"
