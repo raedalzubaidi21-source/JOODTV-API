@@ -693,15 +693,15 @@
       "channels": [
         {
           "channel_name": "الفجر 1",
-          "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=89",
+          "url": "https://panel.tofi-xtv.com/tofi11/tofi11/68",
           "logo_url": "https://up6.cc/2026/11/179495472053891.png",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "stvnew2026",
+          "user_agent": "MTX Player",
           "referer": "",
           "order": 0,
           "headers": {
-            "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+            "X-ToFi": "tofixtv"
           }
         },
         {
