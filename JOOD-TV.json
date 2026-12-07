@@ -672,24 +672,14 @@
           }
         },
         {
-          "channel_name": "Ostora 1 2k",
-          "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4128.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "",
-          "referer": "",
-          "order": 6
-        },
-        {
-          "channel_name": "TOF-1",
+          "channel_name": "OSTORA 1 FHD",
           "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
           "logo_url": "",
           "drm_id": "",
           "drm_key": "",
           "user_agent": "MTX Player",
           "referer": "",
-          "order": 7,
+          "order": 6,
           "headers": {
             "X-ToFi": "tofixtv"
           }
