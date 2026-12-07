@@ -588,21 +588,7 @@
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
         }
       ],
-      "channels": [
-        {
-          "channel_name": "TOF-1",
-          "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "MTX Player",
-          "referer": "",
-          "order": 0,
-          "headers": {
-            "X-ToFi": "tofixtv"
-          }
-        }
-      ]
+      "channels": []
     },
     {
       "category_name": "TOD",
@@ -694,6 +680,19 @@
           "user_agent": "",
           "referer": "",
           "order": 6
+        },
+        {
+          "channel_name": "TOF-1",
+          "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "MTX Player",
+          "referer": "",
+          "order": 7,
+          "headers": {
+            "X-ToFi": "tofixtv"
+          }
         }
       ],
       "sub_categories": [],
