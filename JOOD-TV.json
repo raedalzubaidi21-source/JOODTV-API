@@ -588,7 +588,21 @@
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
         }
       ],
-      "channels": []
+      "channels": [
+        {
+          "channel_name": "TOF-1",
+          "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "MTX Player",
+          "referer": "",
+          "order": 0,
+          "headers": {
+            "X-ToFi": "tofixtv"
+          }
+        }
+      ]
     },
     {
       "category_name": "TOD",
