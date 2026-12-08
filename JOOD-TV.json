@@ -656,19 +656,6 @@
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
-        },
-        {
-          "channel_name": "OSTORA 1 FHD",
-          "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "MTX Player",
-          "referer": "",
-          "order": 6,
-          "headers": {
-            "X-ToFi": "tofixtv"
-          }
         }
       ],
       "sub_categories": [],
