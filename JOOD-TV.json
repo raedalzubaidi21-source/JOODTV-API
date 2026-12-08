@@ -365,56 +365,6 @@
               "user_agent": "",
               "referer": "",
               "order": 0
-            },
-            {
-              "channel_name": "beIN CONNECT",
-              "url": "https://s1.beinconnect.us/index.php?hls=BEIN-7.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
-              "referer": "https://x.com/",
-              "order": 1
-            },
-            {
-              "channel_name": "اوسكار",
-              "url": "http://static.assetsfileslocal.store:8080/assets/res2/java2/1370.css?token=TEJlOGxSTjVmYk5Hektx",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 2
-            },
-            {
-              "channel_name": "ريو",
-              "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1370.css?x=/hls/&token=bEdMOEZOWTBwT0E2ck84",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "ريدز",
-              "url": "https://sport.redstv-yahaydev.workers.dev/live/reds7.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 4
-            },
-            {
-              "channel_name": "GOOD",
-              "url": "http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_7_hd/mono.ts.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -432,46 +382,6 @@
               "user_agent": "",
               "referer": "",
               "order": 0
-            },
-            {
-              "channel_name": "beIN CONNECT",
-              "url": "https://s1.beinconnect.us/index.php?hls=BEIN-8.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 1
-            },
-            {
-              "channel_name": "اوسكار",
-              "url": "https://live.foxtv7.com/stream/so?ch=bein_sports8&q=HD",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 2
-            },
-            {
-              "channel_name": "ريو",
-              "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1379.css?x=/hls/&token=NWM2Qnc1UHZaZldkNzlt",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "GOOD",
-              "url": "http://dashclloudflare.ddns.net/live/ar/qa/bein/bein_sport_8_hd/mono.ts.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
