@@ -14,6 +14,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 1 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4111.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -21,7 +34,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "Tod",
@@ -31,7 +44,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -44,7 +57,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "سوبر 1",
@@ -54,7 +67,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -67,7 +80,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -77,6 +90,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 2 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=2",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4113.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -84,7 +110,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "الوان 2",
@@ -94,7 +120,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 1
+              "order": 2
             },
             {
               "channel_name": "TOD",
@@ -104,7 +130,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -117,7 +143,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -130,7 +156,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -140,6 +166,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 3 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=3",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4115.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -147,7 +186,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "الوان 3",
@@ -157,7 +196,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 1
+              "order": 2
             },
             {
               "channel_name": "سوبر 3",
@@ -167,7 +206,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -180,7 +219,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "ريدز 3",
@@ -190,7 +229,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -200,6 +239,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 4 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=4",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4117.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -207,7 +259,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "سوبر",
@@ -217,7 +269,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 1,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -230,7 +282,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "كويك نت",
@@ -240,7 +292,20 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
+            },
+            {
+              "channel_name": "OSTORA 1 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 5,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -250,6 +315,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 5 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=5",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4119.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -257,7 +335,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "الوان 5",
@@ -267,7 +345,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 1
+              "order": 2
             },
             {
               "channel_name": "سوبر",
@@ -277,7 +355,7 @@
               "drm_key": "",
               "user_agent": "stv2026",
               "referer": "",
-              "order": 2,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -290,7 +368,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -300,6 +378,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 6 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=6",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "كويك نت",
               "url": "http://45.67.56.78/Sport6/index.m3u8",
               "logo_url": "",
@@ -307,7 +398,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "beIN CONNECT",
@@ -317,7 +408,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
               "referer": "https://x.com/",
-              "order": 1
+              "order": 2
             },
             {
               "channel_name": "اوسكار",
@@ -327,7 +418,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "ريو",
@@ -337,7 +428,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "الوان",
@@ -347,7 +438,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -357,6 +448,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 7 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=7",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "كويك نت",
               "url": "http://45.67.56.78/Sport7/index.m3u8",
               "logo_url": "",
@@ -364,7 +468,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -374,6 +478,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 8 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "كويك نت",
               "url": "http://45.67.56.78/Sport8/index.m3u8",
               "logo_url": "",
@@ -381,7 +498,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -391,6 +508,19 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "OSTORA 9 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=9",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "كويك نت",
               "url": "http://45.67.56.78/Sport13/index.m3u8",
               "logo_url": "",
@@ -398,7 +528,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 0
+              "order": 1
             },
             {
               "channel_name": "beIN CONNECT",
@@ -408,7 +538,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 1
+              "order": 2
             },
             {
               "channel_name": "اوسكار",
@@ -418,7 +548,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "ريو",
@@ -428,7 +558,7 @@
               "drm_key": "",
               "user_agent": "OSCARTV2021",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "GOOD",
@@ -438,7 +568,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
