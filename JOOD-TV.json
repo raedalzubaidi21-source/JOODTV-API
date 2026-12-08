@@ -61,21 +61,6 @@
               "user_agent": "",
               "referer": "",
               "order": 3
-            },
-            {
-              "channel_name": "S_1",
-              "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1316.css?x=/hls",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "http://js.newjavalibrary.world:8080/",
-              "order": 4,
-              "headers": {
-                "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-                "Host": "js.newjavalibrary.world:8080",
-                "Accept": "text/css,*/*;q=0.1"
-              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
