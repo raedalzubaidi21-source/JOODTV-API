@@ -63,7 +63,7 @@
               "order": 3
             },
             {
-              "channel_name": "S-1",
+              "channel_name": "S1",
               "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1316.css?x=/hls",
               "logo_url": "",
               "drm_id": "",
@@ -72,8 +72,11 @@
               "referer": "http://js.newjavalibrary.world:8080/",
               "order": 4,
               "headers": {
+                "Origin": "http://js.newjavalibrary.world:8080",
                 "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
-                "Accept": "text/css,*/*;q=0.1"
+                "Host": "js.newjavalibrary.world:8080",
+                "Accept": "text/css,*/*;q=0.1",
+                "Accept-Language": "en-US,en;q=0.9"
               }
             }
           ],
