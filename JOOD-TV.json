@@ -27,57 +27,17 @@
               }
             },
             {
-              "channel_name": "الاسطورة",
-              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4111.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 1
-            },
-            {
-              "channel_name": "كورة سيـــــتي 1",
-              "url": "https://ws.nonoa.space/live1/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 2
-            },
-            {
-              "channel_name": "Tod",
+              "channel_name": "TOD",
               "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 3,
+              "order": 1,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
-            },
-            {
-              "channel_name": "KT1",
-              "url": "https://ktlive.pushyourcss2.world/hls/3e49442596735a8e11506ebccd5f0eb6/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "OSCARTV2021",
-              "referer": "",
-              "order": 4
-            },
-            {
-              "channel_name": "الوان 1",
-              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/156588.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
             },
             {
               "channel_name": "سوبر 1",
@@ -87,7 +47,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 6,
+              "order": 2,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -100,7 +60,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 7
+              "order": 3
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
