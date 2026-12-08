@@ -81,6 +81,16 @@
               "user_agent": "",
               "referer": "",
               "order": 5
+            },
+            {
+              "channel_name": "كورة سيـــــتي 1",
+              "url": "https://ws.nonoa.space/live1/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -232,7 +242,7 @@
               "order": 5
             },
             {
-              "channel_name": "كورة سيـــــتي 1",
+              "channel_name": "كورة سيـــــتي 3",
               "url": "https://live.romera.site/live3/index.m3u8",
               "logo_url": "",
               "drm_id": "",
