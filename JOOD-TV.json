@@ -44,6 +44,19 @@
               "order": 2
             },
             {
+              "channel_name": "S4",
+              "url": "https://sup6.superaicenter.cfd/pages/flccebtkqlsc/index.html",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 3,
+              "headers": {
+                "Origin": "https://li0.highperformanceconnect.shop"
+              }
+            },
+            {
               "channel_name": "OSTORA 1 FHD",
               "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
               "logo_url": "",
@@ -51,7 +64,7 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "X-ToFi": "tofixtv"
               }
@@ -64,7 +77,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -77,7 +90,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -90,7 +103,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 7
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
