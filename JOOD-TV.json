@@ -28,13 +28,16 @@
             },
             {
               "channel_name": "S1",
-              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
+              "url": "https://dy5hrp1igwwre.cloudfront.net/live/bein1.m3u8",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "Abo Ali",
-              "referer": "https://arena.score",
-              "order": 1
+              "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+              "referer": "https://tv1.dzmatch.site/",
+              "order": 1,
+              "headers": {
+                "Origin": "https://tv1.dzmatch.site"
+              }
             },
             {
               "channel_name": "TOD",
