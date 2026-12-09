@@ -14,16 +14,16 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
-              "channel_name": "سوبر 1",
-              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
+              "channel_name": "TOD",
+              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "stvnew2026",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
               "order": 0,
               "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+                "Origin": "https://player.majedfiles.site"
               }
             },
             {
@@ -40,16 +40,29 @@
               }
             },
             {
-              "channel_name": "TOD",
-              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
+              "channel_name": "S2",
+              "url": "https://919c2e654b58.j.cloudfront.hls.ttvnw.net/v1/segment/Cv0CHg8Er_4Yh3rjfoqZGSqQ82TO5M16KpSz3JTJoOO0k6Beoqup-JOY1CWj66LCz1v-pnYbDLwB8pDxx07pDpZZek5POJgwGQSRTQEzd0cHOiEQZT0sW-6XcjLLMpyC3SyFa9AoRHXeMZeI6ZH7fUQpEzG3Eg5IsuEOoT9J1kNXuon1Xo5S6UE4wWLUwqP-yKZIn_qBJxIbGrMntFw4omInTlyhUqs6LfswsThyzlI9Sze66CaZe6CXc8YFPNMJw6_3aDQt0xHSPvtkkfZwu_R2jBta6maiSmDZJeiOVyHwvuCgW7cGikI_Qn7284JNM-Ab1YufiFI2oBU4Y2sLutNgOekW9mNePyz8_Xyx64ISyA2WjNn3YUxH4_69RKHzR03zIIlk9U-6gmsymQ5-fFjLaYk8UBlu_4d5HMXBBIlC2UEoPbeVMHqSoGaDB6Ilpgn9tqqfshw_n-iCj2YU8egqG3hxU5DYpByakPoU-mA-sfiSpkpFimu-h9z4MkjzGgxwP2zAhB6KCLe61hcgASoJZXUtd2VzdC0yMOEQ.ts?dna=ClRXVaQ0VbdnP1Lxt1yTOqO2inTF10M9L6L52a8nJ4PCOp5Th3XHBHDVFtdRk4X1MGDXEdfCjBQ2Avn6zA_Mx_CcB3YJ1JAvzmf0JqGljo4xt-8L-hcaDGYLPM06LOfuKIkuvSABKglldS13ZXN0LTIw4RA",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
+              "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+              "referer": "https://livenew.yallashootstream.com/",
               "order": 2,
               "headers": {
-                "Origin": "https://player.majedfiles.site"
+                "Origin": "https://livenew.yallashootstream.com"
+              }
+            },
+            {
+              "channel_name": "سوبر 1",
+              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "stvnew2026",
+              "referer": "",
+              "order": 3,
+              "headers": {
+                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
             },
             {
@@ -60,20 +73,10 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 3,
+              "order": 4,
               "headers": {
                 "Origin": "https://li0.highperformanceconnect.shop"
               }
-            },
-            {
-              "channel_name": "S2",
-              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1_480/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Abo Ali",
-              "referer": "https://arena.score",
-              "order": 4
             },
             {
               "channel_name": "S3",
