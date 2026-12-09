@@ -117,6 +117,20 @@
               "user_agent": "",
               "referer": "",
               "order": 8
+            },
+            {
+              "channel_name": "S5",
+              "url": "https://api-v1.fallakatv.eu.org/v1/update/0331/3/authorization.m3u8?ey-authorization-client=83a53dc90748852e543145fd9bbe06f13fa5bcc00846930a5088bdb4b0f15586",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "frr",
+              "referer": "https://delivery.fallakatv.eu.org/",
+              "order": 9,
+              "headers": {
+                "Origin": "https://delivery.fallakatv.eu.org",
+                "Authorization": "api-v1.fallakatv.eu.org"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
