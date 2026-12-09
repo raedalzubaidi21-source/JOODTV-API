@@ -57,6 +57,16 @@
               }
             },
             {
+              "channel_name": "S5",
+              "url": "https://ktlive.pushyourcss2.world/hls/9fb1d47d8467e763f5e19405ed13de0f/server/1/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+              "referer": "",
+              "order": 4
+            },
+            {
               "channel_name": "S6",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=24",
               "logo_url": "",
@@ -64,7 +74,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -77,7 +87,7 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "X-ToFi": "tofixtv"
               }
@@ -90,7 +100,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 6,
+              "order": 7,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -103,7 +113,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 7,
+              "order": 8,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -116,7 +126,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
