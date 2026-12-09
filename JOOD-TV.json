@@ -61,6 +61,16 @@
               "user_agent": "",
               "referer": "",
               "order": 3
+            },
+            {
+              "channel_name": "S1",
+              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Abo Ali",
+              "referer": "https://arena.score",
+              "order": 4
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
