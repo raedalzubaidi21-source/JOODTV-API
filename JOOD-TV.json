@@ -57,22 +57,6 @@
               }
             },
             {
-              "channel_name": "S5",
-              "url": "https://api-v1.fallakatv.eu.org/v1/update/0331/3/authorization.m3u8?ey-authorization-client=83a53dc90748852e543145fd9bbe06f13fa5bcc00846930a5088bdb4b0f15586",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "frr",
-              "referer": "https://delivery.fallakatv.eu.org/",
-              "order": 4,
-              "headers": {
-                "Origin": "https://delivery.fallakatv.eu.org",
-                "Authorization": "api-v1.fallakatv.eu.org",
-                "x-mou-token": "VlZOM1QzdEtaVmxGQXg1S0RFcDhjbEpLVmxSd2NVMVdYeGxLQWk4Vkx4Zy9DRnRSV2dsSUJXTnpGa2hSVUNRakNGQlNFQVlITEV0MFMySVZMMGdiV0dWR0RYVW1Gdz09",
-                "pragma": "pragma"
-              }
-            },
-            {
               "channel_name": "S6",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=24",
               "logo_url": "",
@@ -80,7 +64,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 5,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -93,7 +77,7 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 6,
+              "order": 5,
               "headers": {
                 "X-ToFi": "tofixtv"
               }
@@ -106,7 +90,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 7,
+              "order": 6,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -119,7 +103,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 8,
+              "order": 7,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -132,7 +116,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 9
+              "order": 8
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
