@@ -14,18 +14,21 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
-              "channel_name": "S1",
-              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
+              "channel_name": "سوبر 1",
+              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "Abo Ali",
-              "referer": "https://arena.score",
-              "order": 0
+              "user_agent": "stvnew2026",
+              "referer": "",
+              "order": 0,
+              "headers": {
+                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+              }
             },
             {
-              "channel_name": "S2",
-              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1_480/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76",
+              "channel_name": "S1",
+              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
@@ -34,8 +37,8 @@
               "order": 1
             },
             {
-              "channel_name": "S3",
-              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/255645956f21_hlv_hd?ts=1796840392&nonce=sQAnv60&token=60c6ab4831cc18a26dd5c6a845509e3e&sid=46485a3576d187693b07943f5eef2e7f",
+              "channel_name": "TOD",
+              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
@@ -43,7 +46,7 @@
               "referer": "",
               "order": 2,
               "headers": {
-                "Origin": "https://912acsss8af382.siiir.online"
+                "Origin": "https://player.majedfiles.site"
               }
             },
             {
@@ -60,6 +63,29 @@
               }
             },
             {
+              "channel_name": "S2",
+              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1_480/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Abo Ali",
+              "referer": "https://arena.score",
+              "order": 4
+            },
+            {
+              "channel_name": "S3",
+              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/255645956f21_hlv_hd?ts=1796840392&nonce=sQAnv60&token=60c6ab4831cc18a26dd5c6a845509e3e&sid=46485a3576d187693b07943f5eef2e7f",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 5,
+              "headers": {
+                "Origin": "https://912acsss8af382.siiir.online"
+              }
+            },
+            {
               "channel_name": "S5",
               "url": "https://ktlive.pushyourcss2.world/hls/9fb1d47d8467e763f5e19405ed13de0f/server/1/index.m3u8",
               "logo_url": "",
@@ -67,7 +93,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
               "referer": "",
-              "order": 4
+              "order": 6
             },
             {
               "channel_name": "S6",
@@ -77,7 +103,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 5,
+              "order": 7,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -90,35 +116,9 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 6,
-              "headers": {
-                "X-ToFi": "tofixtv"
-              }
-            },
-            {
-              "channel_name": "TOD",
-              "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
-              "order": 7,
-              "headers": {
-                "Origin": "https://player.majedfiles.site"
-              }
-            },
-            {
-              "channel_name": "سوبر 1",
-              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=supertv1",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "stvnew2026",
-              "referer": "",
               "order": 8,
               "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+                "X-ToFi": "tofixtv"
               }
             },
             {
