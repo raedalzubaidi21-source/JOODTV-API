@@ -14,6 +14,26 @@
           "sub_category_logo": "https://j.top4top.io/p_3934fpp9i0.jpg",
           "channels": [
             {
+              "channel_name": "S1",
+              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Abo Ali",
+              "referer": "https://arena.score",
+              "order": 0
+            },
+            {
+              "channel_name": "S2",
+              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1_480/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Abo Ali",
+              "referer": "https://arena.score",
+              "order": 1
+            },
+            {
               "channel_name": "OSTORA 1 FHD",
               "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
               "logo_url": "",
@@ -21,7 +41,7 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 0,
+              "order": 2,
               "headers": {
                 "X-ToFi": "tofixtv"
               }
@@ -34,7 +54,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 1,
+              "order": 3,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -47,7 +67,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 2,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -60,17 +80,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "S1",
-              "url": "https://d12xh5ppj9sxwj.cloudfront.net/b1720/tracks-v1a1/mono.json?token=e2f0942823f77f044eff45116277bc76&ip=122.102.119.51",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Abo Ali",
-              "referer": "https://arena.score",
-              "order": 4
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
