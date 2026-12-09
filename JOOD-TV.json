@@ -34,6 +34,19 @@
               "order": 1
             },
             {
+              "channel_name": "S3",
+              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/255645956f21_hlv_hd?ts=1796840392&nonce=sQAnv60&token=60c6ab4831cc18a26dd5c6a845509e3e&sid=46485a3576d187693b07943f5eef2e7f",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 2,
+              "headers": {
+                "Origin": "https://912acsss8af382.siiir.online"
+              }
+            },
+            {
               "channel_name": "S4",
               "url": "https://sup6.superaicenter.cfd/pages/flccebtkqlsc/index.html",
               "logo_url": "",
@@ -41,7 +54,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 2,
+              "order": 3,
               "headers": {
                 "Origin": "https://li0.highperformanceconnect.shop"
               }
@@ -54,7 +67,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "S6",
@@ -64,7 +77,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -77,7 +90,7 @@
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 5,
+              "order": 6,
               "headers": {
                 "X-ToFi": "tofixtv"
               }
@@ -90,7 +103,7 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 6,
+              "order": 7,
               "headers": {
                 "Origin": "https://player.majedfiles.site"
               }
@@ -103,7 +116,7 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 7,
+              "order": 8,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -116,7 +129,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 9
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
