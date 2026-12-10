@@ -24,6 +24,19 @@
               "order": 0
             },
             {
+              "channel_name": "OSTORA 1 FHD",
+              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "MTX Player",
+              "referer": "",
+              "order": 1,
+              "headers": {
+                "X-ToFi": "tofixtv"
+              }
+            },
+            {
               "channel_name": "TOD",
               "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
               "logo_url": "",
@@ -31,35 +44,9 @@
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
               "referer": "",
-              "order": 1,
-              "headers": {
-                "Origin": "https://player.majedfiles.site"
-              }
-            },
-            {
-              "channel_name": "S1",
-              "url": "https://dy5hrp1igwwre.cloudfront.net/live/bein1.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-              "referer": "https://tv1.dzmatch.site/",
               "order": 2,
               "headers": {
-                "Origin": "https://tv1.dzmatch.site"
-              }
-            },
-            {
-              "channel_name": "S2",
-              "url": "https://919c2e654b58.j.cloudfront.hls.ttvnw.net/v1/segment/Cv0CHg8Er_4Yh3rjfoqZGSqQ82TO5M16KpSz3JTJoOO0k6Beoqup-JOY1CWj66LCz1v-pnYbDLwB8pDxx07pDpZZek5POJgwGQSRTQEzd0cHOiEQZT0sW-6XcjLLMpyC3SyFa9AoRHXeMZeI6ZH7fUQpEzG3Eg5IsuEOoT9J1kNXuon1Xo5S6UE4wWLUwqP-yKZIn_qBJxIbGrMntFw4omInTlyhUqs6LfswsThyzlI9Sze66CaZe6CXc8YFPNMJw6_3aDQt0xHSPvtkkfZwu_R2jBta6maiSmDZJeiOVyHwvuCgW7cGikI_Qn7284JNM-Ab1YufiFI2oBU4Y2sLutNgOekW9mNePyz8_Xyx64ISyA2WjNn3YUxH4_69RKHzR03zIIlk9U-6gmsymQ5-fFjLaYk8UBlu_4d5HMXBBIlC2UEoPbeVMHqSoGaDB6Ilpgn9tqqfshw_n-iCj2YU8egqG3hxU5DYpByakPoU-mA-sfiSpkpFimu-h9z4MkjzGgxwP2zAhB6KCLe61hcgASoJZXUtd2VzdC0yMOEQ.ts?dna=ClRXVaQ0VbdnP1Lxt1yTOqO2inTF10M9L6L52a8nJ4PCOp5Th3XHBHDVFtdRk4X1MGDXEdfCjBQ2Avn6zA_Mx_CcB3YJ1JAvzmf0JqGljo4xt-8L-hcaDGYLPM06LOfuKIkuvSABKglldS13ZXN0LTIw4RA",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-              "referer": "https://livenew.yallashootstream.com/",
-              "order": 3,
-              "headers": {
-                "Origin": "https://livenew.yallashootstream.com"
+                "Origin": "https://player.majedfiles.site"
               }
             },
             {
@@ -70,71 +57,32 @@
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 4,
+              "order": 3,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
             },
             {
-              "channel_name": "S4",
-              "url": "https://sup6.superaicenter.cfd/pages/flccebtkqlsc/index.html",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
-              "order": 5,
-              "headers": {
-                "Origin": "https://li0.highperformanceconnect.shop"
-              }
-            },
-            {
-              "channel_name": "S3",
-              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/255645956f21_hlv_hd?ts=1796840392&nonce=sQAnv60&token=60c6ab4831cc18a26dd5c6a845509e3e&sid=46485a3576d187693b07943f5eef2e7f",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
-              "referer": "",
-              "order": 6,
-              "headers": {
-                "Origin": "https://912acsss8af382.siiir.online"
-              }
-            },
-            {
-              "channel_name": "S5",
+              "channel_name": "الوان",
               "url": "https://ktlive.pushyourcss2.world/hls/9fb1d47d8467e763f5e19405ed13de0f/server/1/index.m3u8",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "Mozilla/5.0 (Linux; Android 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
               "referer": "",
-              "order": 7
+              "order": 4
             },
             {
-              "channel_name": "S6",
+              "channel_name": "الوان 1",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=24",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "stvnew2026",
               "referer": "",
-              "order": 8,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
-            },
-            {
-              "channel_name": "OSTORA 1 FHD",
-              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "MTX Player",
-              "referer": "",
-              "order": 9,
-              "headers": {
-                "X-ToFi": "tofixtv"
               }
             }
           ],
