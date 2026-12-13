@@ -701,16 +701,17 @@
           }
         },
         {
-          "channel_name": "TOD test",
-          "url": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site/live/ch3/1630f4cdb5bf4a92976d009d0eadcf36.1795272959.1797864959.2.ccdfed7bc955fe5e288132cbaed60d7f4becf31bf637f23e2704e81ecdeb4744/master.css",
-          "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
+          "channel_name": "TEST",
+          "url": "https://inkvm.com/ct?rb=UTkWWGovCgXDaKMTdrfI6h1k5N8Lgwt2FawL9KGRZe-qPiMTSfh1_X5wSfHosqpx-wKND1b7-mCglIx4vD_vAwCOCG5Ke7LBatfe80tLMfuAL0fkZMhuGayfxU73VRLPKMNHNMZV5hST7MczLLxHsWzI86NoTFES2WV9yHK7L4UrnmlAQfUGyqd1AhcYuYuwfFC6aEeyQAjtIHIreHlPandphKg7LVPF1IBb95jTngl0MA3It2wP7y0l-h_xiIH61J7buDDcD9sRq1feImr8YOKTCEqP5wiU6N0PJ3l2T6oPsA_K0pExq2y8jxV9FRqZbdd-iyAIRmuIujjcT_mb2mlOYEdoE1vDzftrNhNxObUq3qELriBwtu0Wuh2TbYZZ1bYvVLCIoWQaNA1M62COwgRsFCl9kttjgRmEnPKpubE1jr8l8_-9ciC-8qlu7F2iZFw86oG_-4QXJFsdWD1WHQ%3D%3D&request_ab2=0&zoneid=12182662&wpo=0&rr=204&tcv=2&et=1&sw=1600&sh=900&tb=false&mtp=0&ti=1",
+          "logo_url": "",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-          "referer": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site/",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+          "referer": "https://m.nowcity.site/",
           "order": 6,
           "headers": {
-            "Origin": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site"
+            "Origin": "https://m.nowcity.site",
+            "Cookie": "08029c8778424f16e273c8a4b3a05423"
           }
         }
       ],
