@@ -180,6 +180,19 @@
               "user_agent": "",
               "referer": "",
               "order": 6
+            },
+            {
+              "channel_name": "SIR TV",
+              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/22e87861eefb_hlv_hd?ts=1797167112&nonce=ZhRI1fs8&token=a760ef199548612b5c0a89d9afbf05b0&sid=c958fb110d3ecc4ce5349ff13ad75471",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "referer": "",
+              "order": 7,
+              "headers": {
+                "Origin": "https://912acsss8af382.siiir.online"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
