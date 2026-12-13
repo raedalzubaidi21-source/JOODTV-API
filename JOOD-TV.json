@@ -701,6 +701,19 @@
           }
         },
         {
+          "channel_name": "ضوئي 1",
+          "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=SOLO_1",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "stvnew2026",
+          "referer": "",
+          "order": 6,
+          "headers": {
+            "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+          }
+        },
+        {
           "channel_name": "ضوئي 2",
           "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=SOLO_2",
           "logo_url": "",
@@ -708,7 +721,20 @@
           "drm_key": "",
           "user_agent": "stvnew2026",
           "referer": "",
-          "order": 6,
+          "order": 7,
+          "headers": {
+            "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+          }
+        },
+        {
+          "channel_name": "ضوئي 3",
+          "url": "https://super-tv-api.sltv.workers.dev/api/play.m3u8?id=SOLO_3",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "stvnew2026",
+          "referer": "",
+          "order": 8,
           "headers": {
             "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
           }
