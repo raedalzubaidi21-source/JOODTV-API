@@ -624,16 +624,13 @@
       "channels": [
         {
           "channel_name": "TOD 1",
-          "url": "https://smarter.thmanyah-ass.site/live/ch1/c240cb857a694e2f88cb006d7234bc03.1795261633.1797853633.2.4aef00e8e409e230be4374729f9cba6e6349d6a64214c428ff5ae2039121cc00/master.css",
+          "url": "https://smarter.majed-yalla-vps-1.site/live/ch1/b9d754462c7b4b8691217af8df633382.1796567876.1799159876.1.361358e0487cd5ad15ff8e0d0a4cce8749321fa21d6a3da9d6d48c68904ac3cb/master.css?.m3u8",
           "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
           "referer": "",
-          "order": 0,
-          "headers": {
-            "Origin": "https://player.majedfiles.site"
-          }
+          "order": 0
         },
         {
           "channel_name": "TOD 2",
