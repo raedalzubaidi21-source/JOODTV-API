@@ -699,6 +699,19 @@
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
+        },
+        {
+          "channel_name": "TOD test",
+          "url": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site/live/ch3/1630f4cdb5bf4a92976d009d0eadcf36.1795272959.1797864959.2.ccdfed7bc955fe5e288132cbaed60d7f4becf31bf637f23e2704e81ecdeb4744/master.css",
+          "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+          "referer": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site/",
+          "order": 6,
+          "headers": {
+            "Origin": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site"
+          }
         }
       ],
       "sub_categories": [],
