@@ -644,16 +644,13 @@
         },
         {
           "channel_name": "TOD 3",
-          "url": "https://smarter.odhjlnjflkmjpohjtrohjggrfrgfdgrey.site/live/ch3/1630f4cdb5bf4a92976d009d0eadcf36.1795272959.1797864959.2.ccdfed7bc955fe5e288132cbaed60d7f4becf31bf637f23e2704e81ecdeb4744/master.css",
+          "url": "https://smarter.majed-yalla-vps-1.site/live/ch3/81336a92bcca4d758f139b44faad2c4a.1796569690.1799161690.1.21f72333025ff7352d45aafc3ec3a39d7f522e84df99e2f5da458cd934b6bdad/master.css?.m3u8",
           "logo_url": "https://j.top4top.io/p_3985dukuz1.png",
           "drm_id": "",
           "drm_key": "",
           "user_agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
           "referer": "https://player.majedfiles.site/",
-          "order": 2,
-          "headers": {
-            "Origin": "https://player.majedfiles.site"
-          }
+          "order": 2
         },
         {
           "channel_name": "TOD 4",
