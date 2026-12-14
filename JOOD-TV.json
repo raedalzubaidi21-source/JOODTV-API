@@ -617,7 +617,18 @@
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
         }
       ],
-      "channels": []
+      "channels": [
+        {
+          "channel_name": "بث خاص 1",
+          "url": "https://kick-stream-utk6.onrender.com/stream.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 0
+        }
+      ]
     },
     {
       "category_name": "TOD",
