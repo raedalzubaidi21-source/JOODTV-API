@@ -356,6 +356,16 @@
               "user_agent": "",
               "referer": "",
               "order": 5
+            },
+            {
+              "channel_name": "Reds4",
+              "url": "https://sports.redstv-yahaydev.workers.dev/live/reds93.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
