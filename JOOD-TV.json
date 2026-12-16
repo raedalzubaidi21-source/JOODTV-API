@@ -136,6 +136,16 @@
               }
             },
             {
+              "channel_name": "Reds 2",
+              "url": "https://sports.redstv-yahaydev.workers.dev/live/reds91.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 2
+            },
+            {
               "channel_name": "beIN Y2",
               "url": "http://x27.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8",
               "logo_url": "",
@@ -143,7 +153,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 2
+              "order": 3
             },
             {
               "channel_name": "الاسطورة",
@@ -153,7 +163,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 4
             },
             {
               "channel_name": "الوان 2",
@@ -163,20 +173,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 4
-            },
-            {
-              "channel_name": "TOD",
-              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "stvnew2026",
-              "referer": "",
-              "order": 5,
-              "headers": {
-                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
-              }
+              "order": 5
             },
             {
               "channel_name": "سوبر",
@@ -192,16 +189,16 @@
               }
             },
             {
-              "channel_name": "SIR TV",
-              "url": "https://jqyjghfms1mu8zcd1.livekooravip.com/kooora/22e87861eefb_hlv_hd?ts=1797167112&nonce=ZhRI1fs8&token=a760ef199548612b5c0a89d9afbf05b0&sid=c958fb110d3ecc4ce5349ff13ad75471",
+              "channel_name": "TOD",
+              "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD2",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+              "user_agent": "stvnew2026",
               "referer": "",
               "order": 7,
               "headers": {
-                "Origin": "https://912acsss8af382.siiir.online"
+                "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
             }
           ],
