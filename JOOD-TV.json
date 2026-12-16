@@ -422,6 +422,16 @@
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
+            },
+            {
+              "channel_name": "beIN Y5",
+              "url": "http://x35.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
