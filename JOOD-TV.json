@@ -502,6 +502,16 @@
               "user_agent": "",
               "referer": "",
               "order": 5
+            },
+            {
+              "channel_name": "beIN Y6",
+              "url": "http://x35.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
