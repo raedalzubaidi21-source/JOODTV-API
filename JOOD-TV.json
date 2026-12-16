@@ -349,6 +349,16 @@
               "user_agent": "",
               "referer": "alktlin12",
               "order": 4
+            },
+            {
+              "channel_name": "beIN Y4",
+              "url": "http://x35.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
