@@ -750,6 +750,19 @@
           "headers": {
             "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
           }
+        },
+        {
+          "channel_name": "تجريبية",
+          "url": "https://loca.turn-cdn.xyz/json/index.m3u8?id=0331/3",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "frr",
+          "referer": "",
+          "order": 9,
+          "headers": {
+            "x-aghmdev-token": "QUJrUVZ5d05ER01KUGpGSFBDQW1MZ3djYWlJdmYwTVhBVVV4T3lVeUpRWVFJeDh4SkEwRk1SVTNObEV0SXpwaUNUNHhRendnQUd3TUhoRXVBUmsyRlMwekdDUUlQaWtFS3hNPQ"
+          }
         }
       ],
       "sub_categories": [],
