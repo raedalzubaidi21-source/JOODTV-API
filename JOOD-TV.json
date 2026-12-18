@@ -83,7 +83,7 @@
               }
             },
             {
-              "channel_name": "SHA1",
+              "channel_name": "S1",
               "url": "https://loca.turn-cdn.xyz/json/index.m3u8?id=0331/3",
               "logo_url": "",
               "drm_id": "",
@@ -92,7 +92,7 @@
               "referer": "",
               "order": 6,
               "headers": {
-                "x-aghmdev-token": "QUJrUVZ5d05ER01KTGlFSlBTQW1MZ3djYWlJdmYwTVhBVVV4T3lVeUpRWVFJeDh4SkEwRk1SVTNObEV0SXpwaUNUNDlCRDRlTm1zUE1Ec3VBUmsyRlMwekdDUUpBREZIS3hNPQ"
+                "x-aghmdev-token": "QUJrUVZ5d05ER01KUGpGSFBDQW1MZ3djYWlJdmYwTVhBVVV4T3lVeUpRWVFJeDh4SkEwRk1SVTNObEV0SXpwaUNUNHhRendnQUd3TUhoRXVBUmsyRlMwekdDUUlQaWtFS3hNPQ"
               }
             }
           ],
