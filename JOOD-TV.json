@@ -752,7 +752,7 @@
           }
         },
         {
-          "channel_name": "TEST FHD 1",
+          "channel_name": "TEST",
           "url": "https://goostone26.optikl.ink/main.php?id=4128&cat=333",
           "logo_url": "",
           "drm_id": "",
@@ -762,11 +762,8 @@
           "order": 9,
           "headers": {
             "Origin": "https://www.w2.maziikaaaaa.shop",
-            "sec-ch-ua": "\"Not/A)Brand\";v=\"99\", \"Google Chrome\";v=\"136\", \"Chromium\";v=\"136\"",
-            "Sec-Fetch-Site": "cross-site",
-            "Sec-Fetch-Dest": "empty",
-            "Connection": "Keep-Alive",
-            "Accept-Encoding": "gzip"
+            "id": "4128",
+            "cat": "333"
           }
         }
       ],
