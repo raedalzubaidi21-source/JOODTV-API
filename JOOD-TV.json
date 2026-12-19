@@ -752,16 +752,18 @@
           }
         },
         {
-          "channel_name": "تجريبية",
-          "url": "https://loca.turn-cdn.xyz/json/index.m3u8?id=0331/3",
+          "channel_name": "TEST FHD",
+          "url": "https://goostone26.optikl.ink/main.php?id=4128&cat=333",
           "logo_url": "",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "frr",
-          "referer": "",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+          "referer": "https://www.w2.maziikaaaaa.shop/",
           "order": 9,
           "headers": {
-            "x-aghmdev-token": "QUJrUVZ5d05ER01KUGpGSFBDQW1MZ3djYWlJdmYwTVhBVVV4T3lVeUpRWVFJeDh4SkEwRk1SVTNObEV0SXpwaUNUNHhRendnQUd3TUhoRXVBUmsyRlMwekdDUUlQaWtFS3hNPQ"
+            "Origin": "https://www.w2.maziikaaaaa.shop",
+            "Host": "goostone26.optikl.ink",
+            "sec-ch-ua": "\"Not/A)Brand\";v=\"99\", \"Google Chrome\";v=\"136\", \"Chromium\";v=\"136\""
           }
         }
       ],
