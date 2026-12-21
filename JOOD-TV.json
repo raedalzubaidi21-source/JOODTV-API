@@ -24,8 +24,8 @@
               "order": 0
             },
             {
-              "channel_name": "Reds1",
-              "url": "http://sports.redstv-yahaydev.workers.dev/live/reds1.m3u8",
+              "channel_name": "الاسطورة",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4111.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
@@ -34,17 +34,14 @@
               "order": 1
             },
             {
-              "channel_name": "OSTORA 1 FHD",
-              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=1",
+              "channel_name": "Reds1",
+              "url": "http://sports.redstv-yahaydev.workers.dev/live/reds1.m3u8",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "MTX Player",
+              "user_agent": "",
               "referer": "",
-              "order": 2,
-              "headers": {
-                "X-ToFi": "tofixtv"
-              }
+              "order": 2
             },
             {
               "channel_name": "سوبر 1",
@@ -100,17 +97,14 @@
               "order": 0
             },
             {
-              "channel_name": "OSTORA 2 FHD",
-              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=2",
+              "channel_name": "الاسطورة",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4113.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "MTX Player",
+              "user_agent": "",
               "referer": "",
-              "order": 1,
-              "headers": {
-                "X-ToFi": "tofixtv"
-              }
+              "order": 1
             },
             {
               "channel_name": "Reds2",
@@ -196,17 +190,14 @@
               "order": 0
             },
             {
-              "channel_name": "OSTORA 3 FHD",
-              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=3",
+              "channel_name": "الاسطورة",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4115.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
               "user_agent": "MTX Player",
               "referer": "",
-              "order": 1,
-              "headers": {
-                "X-ToFi": "tofixtv"
-              }
+              "order": 1
             },
             {
               "channel_name": "beIN Y3",
@@ -279,17 +270,14 @@
               "order": 0
             },
             {
-              "channel_name": "OSTORA 4 FHD",
-              "url": "https://tv1.qamhad.com/live/tofi_channels.php?ch=4",
+              "channel_name": "الاسطورة",
+              "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4117.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
               "drm_id": "",
               "drm_key": "",
-              "user_agent": "MTX Player",
+              "user_agent": "",
               "referer": "",
-              "order": 1,
-              "headers": {
-                "X-ToFi": "tofixtv"
-              }
+              "order": 1
             },
             {
               "channel_name": "الاسطورة",
