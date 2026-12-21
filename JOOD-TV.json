@@ -699,6 +699,16 @@
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
+        },
+        {
+          "channel_name": "ضوئي فقط 1",
+          "url": "http://104.160.15.52/lbengine/+ph/DyINaX1VKgoOgqP7AM9__hi__Kj3Gw9Rn72nxA__hi__8pTGkyArOp1576x4DzCA1__hi__CF6n5xJ45r6dcBRZLeB4m7o2PASzR__ih__6ODEx5z3sv__ih__9uVfHc4lKNsGZR__ih____ih__1VZAXVQjnMgsvTYaFmBwODAc4gnntKZ91uKWz4ofZ9jlALJClt2EBv3HVM9n3RVl6fQ9KLxHS8Af5BvzS7IHcKnA3BY0PUcewvkR5qbF__hi__sVKMRXf5QW03Dpmiwj2JyBu6nrXZa9uX4OzKP__hi__zmsmpUZknBr2DvcfPfiL3wfL6dheSh3eqDD4eQxvoxxI=---/cache/Kora-PL-LB/master.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 6
         }
       ],
       "sub_categories": [],
