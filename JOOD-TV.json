@@ -78,20 +78,6 @@
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
-            },
-            {
-              "channel_name": "نت",
-              "url": "http://127.0.0.1:37649/live/sdk-play-channel?channel-url=turbo://live.0vcmc02vl8agx9z8jqsx/79c9c3765c92d3ee7100533e61987a91581b&ws_secret=06d17abf7cf97898&ws_time=6b2b0f39",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "okhttp/4.12.0",
-              "referer": "",
-              "order": 6,
-              "headers": {
-                "Host": "127.0.0.1:37649",
-                "Content-Type": "application/json"
-              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -715,14 +701,18 @@
           }
         },
         {
-          "channel_name": "ضوئي فقط 1",
-          "url": "http://104.160.15.52/lbengine/+ph/DyINaX1VKgoOgqP7AM9__hi__Kj3Gw9Rn72nxA__hi__8pTGkyArOp1576x4DzCA1__hi__CF6n5xJ45r6dcBRZLeB4m7o2PASzR__ih__6ODEx5z3sv__ih__9uVfHc4lKNsGZR__ih____ih__1VZAXVQjnMgsvTYaFmBwODAc4gnntKZ91uKWz4ofZ9jlALJClt2EBv3HVM9n3RVl6fQ9KLxHS8Af5BvzS7IHcKnA3BY0PUcewvkR5qbF__hi__sVKMRXf5QW03Dpmiwj2JyBu6nrXZa9uX4OzKP__hi__zmsmpUZknBr2DvcfPfiL3wfL6dheSh3eqDD4eQxvoxxI=---/cache/Kora-PL-LB/master.m3u8",
+          "channel_name": "ضوئي 1",
+          "url": "http://assets.pushyourcss.world:8080/assets/res2/java2/1319.css?x=/hls",
           "logo_url": "https://k.top4top.io/p_40073wh180.jpeg",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "",
-          "referer": "",
-          "order": 6
+          "user_agent": "OSCARTV2021",
+          "referer": "http://js.newjavalibrary.world:8080/",
+          "order": 6,
+          "headers": {
+            "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
+            "Host": "js.newjavalibrary.world:8080"
+          }
         }
       ],
       "sub_categories": [],
