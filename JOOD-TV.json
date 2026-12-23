@@ -778,6 +778,16 @@
           "user_agent": "",
           "referer": "",
           "order": 5
+        },
+        {
+          "channel_name": "beIN ضوئي 3",
+          "url": "http://restreamott.xyz/restreamtreetv/Arenatomas11/2632",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 6
         }
       ],
       "sub_categories": [],
