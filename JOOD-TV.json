@@ -708,16 +708,6 @@
       "category_name": "beIN ضوئي",
       "channels": [
         {
-          "channel_name": "ضوئي فقط",
-          "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/tracks-v1a1/mono.ts.m3u8",
-          "logo_url": "https://k.top4top.io/p_40073wh180.jpeg",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "",
-          "referer": "",
-          "order": 0
-        },
-        {
           "channel_name": "ضوئي فقط 1",
           "url": "http://1748036.765419437.growthtry.com/live/harsh2026mar/harshmar2026/652310?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
           "logo_url": "https://k.top4top.io/p_40073wh180.jpeg",
@@ -725,7 +715,7 @@
           "drm_key": "",
           "user_agent": "",
           "referer": "",
-          "order": 1
+          "order": 0
         },
         {
           "channel_name": "ضوئي 1",
@@ -735,7 +725,7 @@
           "drm_key": "",
           "user_agent": "OSCARTV2021",
           "referer": "http://js.newjavalibrary.world:8080/",
-          "order": 2,
+          "order": 1,
           "headers": {
             "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
             "Host": "js.newjavalibrary.world:8080"
@@ -749,7 +739,7 @@
           "drm_key": "",
           "user_agent": "OSCARTV2021",
           "referer": "http://js.newjavalibrary.world:8080/",
-          "order": 3,
+          "order": 2,
           "headers": {
             "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
             "Host": "js.newjavalibrary.world:8080"
@@ -763,11 +753,21 @@
           "drm_key": "",
           "user_agent": "OSCARTV2021",
           "referer": "http://js.newjavalibrary.world:8080/",
-          "order": 4,
+          "order": 3,
           "headers": {
             "Cookie": "ot=itns4r4.gngWmWLEMWZdTEDt9R3NUL3f9Lb.7z36PRGk3wZ4yqycutJND8IsPAx.czUbDH5FI8SFGKZqVGyAzTNfwKw.0bZbt_cXmy33LgETWvQOPMUOkWR.r47331.7E0S_oZxb5uceyTBEWclO-W5SqW",
             "Host": "js.newjavalibrary.world:8080"
           }
+        },
+        {
+          "channel_name": "ضوئي فقط 1",
+          "url": "http://restreamott.xyz/restreamtreetv/Arenatomas11/164723",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 4
         }
       ],
       "sub_categories": [],
