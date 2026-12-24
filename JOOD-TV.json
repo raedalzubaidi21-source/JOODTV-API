@@ -722,6 +722,16 @@
               "user_agent": "",
               "referer": "",
               "order": 7
+            },
+            {
+              "channel_name": "الفجر 1 ضوئي",
+              "url": "https://fajer-4u.b-cdn.net/1.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 8
             }
           ],
           "sub_category_logo": "https://k.top4top.io/p_40073wh180.jpeg"
