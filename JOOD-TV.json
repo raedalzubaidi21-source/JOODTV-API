@@ -674,36 +674,6 @@
               }
             },
             {
-              "channel_name": "beIN ضوئي 2",
-              "url": "http://restreamott.xyz/restreamtreetv/Arenatomas11/2631",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 3
-            },
-            {
-              "channel_name": "beIN ضوئي 3",
-              "url": "http://restreamott.xyz/restreamtreetv/Arenatomas11/2632",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 4
-            },
-            {
-              "channel_name": "beIN ضوئي 4",
-              "url": "http://restreamott.xyz/restreamtreetv/Arenatomas11/2633",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
-            },
-            {
               "channel_name": "الفجر 1 ضوئي",
               "url": "https://fajer-4u.b-cdn.net/1.m3u8",
               "logo_url": "",
@@ -711,7 +681,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 3
             }
           ],
           "sub_category_logo": "https://k.top4top.io/p_40073wh180.jpeg"
