@@ -823,6 +823,19 @@
           "headers": {
             "Cookie": "GAESA=CrABMDA1ODkyNTdlYmFmNzBkMTNlODYwZjA5NTM1NTYxMjExYzA3MDg0ZDE3NmY5ZjNiMzdhMTM5NjQ4MGU3YmZkNGRhMjdiYTdlMTc1ZTYzMzEzMzUxOWIwMmE1YjFjOWYwMDA2NWRkMmZiZjE5NWNmNmZiNTQ3MWE1ZWQxMzk4NjE5OWU0MWYyMzY4NDRkODRjNjQ0YTRkYTBiMmRlZTI0ZGQxMjk5Nzc3ZGUzNDg3ODcQ4YD-oqs0"
           }
+        },
+        {
+          "channel_name": "فالكون 1",
+          "url": "https://yusfstore.ai.studio/live/falcone1.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+          "referer": "",
+          "order": 7,
+          "headers": {
+            "Cookie": "GAESA=CrABMDA1ODkyNTdlYmFmNzBkMTNlODYwZjA5NTM1NTYxMjExYzA3MDg0ZDE3NmY5ZjNiMzdhMTM5NjQ4MGU3YmZkNGRhMjdiYTdlMTc1ZTYzMzEzMzUxOWIwMmE1YjFjOWYwMDA2NWRkMmZiZjE5NWNmNmZiNTQ3MWE1ZWQxMzk4NjE5OWU0MWYyMzY4NDRkODRjNjQ0YTRkYTBiMmRlZTI0ZGQxMjk5Nzc3ZGUzNDg3ODcQ4YD-oqs0"
+          }
         }
       ],
       "sub_categories": [],
