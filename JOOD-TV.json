@@ -767,6 +767,19 @@
           "headers": {
             "Origin": "https://player.majedfiles.site"
           }
+        },
+        {
+          "channel_name": "تجريبي",
+          "url": "https://fhlsport957.cdq805neth.xyz/token-JkMtzuSSLqeG6mUrl_Y5nzqLlJvWgi7jbXevz6cfFWL27-PIHUFSApQrrgtMWlIdWn_byzxim_xzf5geFxsIvspgREq3b/cfall/s2001/v3b/9or43795nUE0pQbiY3A4YKEmZQxlYwA4p3EgZv5iozH%3D/super/3x_1049855.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+          "referer": "https://morgan01cf.8l3duspoken587uclock.cfd/",
+          "order": 6,
+          "headers": {
+            "x-ws-request-id": "6b2f9ff8_PS-SIN-04AGc200_28143-19196"
+          }
         }
       ],
       "sub_categories": [],
