@@ -682,6 +682,16 @@
               "user_agent": "",
               "referer": "",
               "order": 3
+            },
+            {
+              "channel_name": "Bein1",
+              "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 4
             }
           ],
           "sub_category_logo": "https://k.top4top.io/p_40073wh180.jpeg"
