@@ -849,6 +849,16 @@
           "headers": {
             "Cookie": "GAESA=CrABMDA1ODkyNTdlYmFmNzBkMTNlODYwZjA5NTM1NTYxMjExYzA3MDg0ZDE3NmY5ZjNiMzdhMTM5NjQ4MGU3YmZkNGRhMjdiYTdlMTc1ZTYzMzEzMzUxOWIwMmE1YjFjOWYwMDA2NWRkMmZiZjE5NWNmNmZiNTQ3MWE1ZWQxMzk4NjE5OWU0MWYyMzY4NDRkODRjNjQ0YTRkYTBiMmRlZTI0ZGQxMjk5Nzc3ZGUzNDg3ODcQ4YD-oqs0"
           }
+        },
+        {
+          "channel_name": "دهوك سبورت",
+          "url": "http://main.light-ott.net/play/live.php?mac=00:1B:79:38:06:DF&stream=638674&extension=ts",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "VLC/3.0.20 LibVLC/3.0.20",
+          "referer": "",
+          "order": 9
         }
       ],
       "sub_categories": [],
