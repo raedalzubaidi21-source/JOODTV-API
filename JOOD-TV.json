@@ -1829,6 +1829,36 @@
           "user_agent": "",
           "referer": "",
           "order": 28
+        },
+        {
+          "channel_name": "ONE SPORTS",
+          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 29
+        },
+        {
+          "channel_name": "FIVE SPORTS",
+          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 30
+        },
+        {
+          "channel_name": "FIVE SPORTS PLUS",
+          "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 31
         }
       ],
       "image": "https://j.top4top.io/p_3969rdv930.jpg"
