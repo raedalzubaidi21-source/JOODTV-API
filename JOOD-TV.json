@@ -849,6 +849,16 @@
           "headers": {
             "Cookie": "GAESA=CrABMDA1ODkyNTdlYmFmNzBkMTNlODYwZjA5NTM1NTYxMjExYzA3MDg0ZDE3NmY5ZjNiMzdhMTM5NjQ4MGU3YmZkNGRhMjdiYTdlMTc1ZTYzMzEzMzUxOWIwMmE1YjFjOWYwMDA2NWRkMmZiZjE5NWNmNmZiNTQ3MWE1ZWQxMzk4NjE5OWU0MWYyMzY4NDRkODRjNjQ0YTRkYTBiMmRlZTI0ZGQxMjk5Nzc3ZGUzNDg3ODcQ4YD-oqs0"
           }
+        },
+        {
+          "channel_name": "كـــــورة سيتي 1",
+          "url": "https://ez.romera.site/houaz1/index.m3u8",
+          "logo_url": "",
+          "drm_id": "",
+          "drm_key": "",
+          "user_agent": "",
+          "referer": "",
+          "order": 9
         }
       ],
       "sub_categories": [],
