@@ -88,6 +88,19 @@
               "user_agent": "",
               "referer": "",
               "order": 6
+            },
+            {
+              "channel_name": "S-DR",
+              "url": "https://redperch.space/dramacardinalv2.php?id=beinsport1_dl",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "okhttp/4.12.0",
+              "referer": "",
+              "order": 7,
+              "headers": {
+                "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
+              }
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
