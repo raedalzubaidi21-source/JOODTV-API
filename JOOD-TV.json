@@ -57,16 +57,6 @@
               }
             },
             {
-              "channel_name": "beIN Y 1",
-              "url": "http://x35.new-redirect.online/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 4
-            },
-            {
               "channel_name": "TOD-1",
               "url": "https://super-tv-api.stvmax.workers.dev/api/play.m3u8?id=TOD1",
               "logo_url": "",
@@ -74,7 +64,7 @@
               "drm_key": "",
               "user_agent": "stv2027",
               "referer": "",
-              "order": 5,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -87,7 +77,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "S-DR",
@@ -97,7 +87,7 @@
               "drm_key": "",
               "user_agent": "okhttp/4.12.0",
               "referer": "",
-              "order": 7,
+              "order": 6,
               "headers": {
                 "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
               }
@@ -140,16 +130,6 @@
               "order": 2
             },
             {
-              "channel_name": "beIN Y2",
-              "url": "http://x27.new-redirect.online/page/232f38398bb5487e8fbe3ac55d287219/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 3
-            },
-            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4113.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -157,7 +137,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 4
+              "order": 3
             },
             {
               "channel_name": "الوان 2",
@@ -167,7 +147,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 5
+              "order": 4
             },
             {
               "channel_name": "سوبر",
@@ -177,7 +157,7 @@
               "drm_key": "",
               "user_agent": "stv2027",
               "referer": "",
-              "order": 6,
+              "order": 5,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -190,7 +170,7 @@
               "drm_key": "",
               "user_agent": "stv2027",
               "referer": "",
-              "order": 7,
+              "order": 6,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -203,7 +183,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 8
+              "order": 7
             },
             {
               "channel_name": "S-DR",
@@ -213,7 +193,7 @@
               "drm_key": "",
               "user_agent": "okhttp/4.12.0",
               "referer": "",
-              "order": 9,
+              "order": 8,
               "headers": {
                 "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
               }
@@ -246,16 +226,6 @@
               "order": 1
             },
             {
-              "channel_name": "beIN Y3",
-              "url": "http://x16.new-redirect.online/page/ed5d74ada0e14fdfbf542f4891ee280c/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 2
-            },
-            {
               "channel_name": "الاسطورة",
               "url": "https://4utvhhhhhhhhhhhhhhhh.bsnfm0bepb.workers.dev/ch/4115.m3u8?k=k9Qm2Vx7Lp4Rt8Zc3Nb6Hd1F",
               "logo_url": "",
@@ -263,7 +233,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 3
+              "order": 2
             },
             {
               "channel_name": "الوان 3",
@@ -273,7 +243,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "alktlin12",
-              "order": 4
+              "order": 3
             },
             {
               "channel_name": "سوبر 3",
@@ -283,7 +253,7 @@
               "drm_key": "",
               "user_agent": "stv2027",
               "referer": "",
-              "order": 5,
+              "order": 4,
               "headers": {
                 "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
               }
@@ -296,7 +266,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "S-DR",
@@ -306,7 +276,7 @@
               "drm_key": "",
               "user_agent": "okhttp/4.12.0",
               "referer": "",
-              "order": 7,
+              "order": 6,
               "headers": {
                 "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
               }
@@ -372,16 +342,6 @@
               "order": 4
             },
             {
-              "channel_name": "beIN Y4",
-              "url": "http://x35.new-redirect.online/page/cb16edd6d91e4cec8325f5a4b610d069/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
-            },
-            {
               "channel_name": "Reds4",
               "url": "https://sports.redstv-yahaydev.workers.dev/live/reds93.m3u8",
               "logo_url": "",
@@ -389,7 +349,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 5
             },
             {
               "channel_name": "S-DR",
@@ -399,7 +359,7 @@
               "drm_key": "",
               "user_agent": "okhttp/4.12.0",
               "referer": "",
-              "order": 7,
+              "order": 6,
               "headers": {
                 "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
               }
@@ -468,16 +428,6 @@
               }
             },
             {
-              "channel_name": "beIN Y5",
-              "url": "http://x35.new-redirect.online/page/a54b4ad135ad4bfeb118e2270594d7e2/index.m3u8",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 5
-            },
-            {
               "channel_name": "Reds5",
               "url": "http://sport.redstv-yahaydev.workers.dev/live/reds94.m3u8",
               "logo_url": "",
@@ -485,7 +435,7 @@
               "drm_key": "",
               "user_agent": "",
               "referer": "",
-              "order": 6
+              "order": 5
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
@@ -556,16 +506,6 @@
               "user_agent": "",
               "referer": "",
               "order": 5
-            },
-            {
-              "channel_name": "beIN Y6",
-              "url": "http://x35.new-redirect.online/page/6b3a8080a1f64be6910f5d9e4657615f/index.m3u",
-              "logo_url": "",
-              "drm_id": "",
-              "drm_key": "",
-              "user_agent": "",
-              "referer": "",
-              "order": 6
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
