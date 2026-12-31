@@ -1331,13 +1331,16 @@
         },
         {
           "channel_name": "الرابعة الرياضية 2",
-          "url": "http://forevertv.me:2095/live/mahar02/298751358999/444218.m3u8",
+          "url": "https://super-tv-api.stvcore.workers.dev/api/play.m3u8?id=al_rab3a2",
           "logo_url": "https://up6.cc/2026/11/179439961710811.jpg",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "",
+          "user_agent": "stv2027",
           "referer": "",
-          "order": 3
+          "order": 3,
+          "headers": {
+            "X-App-Key": "stv_super_2026_X7kP9mQ2vL8nR4zT6"
+          }
         },
         {
           "channel_name": "الرابعة الرياضية +1",
