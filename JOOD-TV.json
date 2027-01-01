@@ -1298,16 +1298,13 @@
       "channels": [
         {
           "channel_name": "العراقية الرياضية",
-          "url": "https://clo11.cloudapidatahostingservices.shop/adashnorm2/zvluyabipkzc/index.html",
+          "url": "https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798832803/ei/Q643a9qcDZ-ihc4PyNS3-A8/ip/188.72.46.208/id/KTQUFYyIM20.1/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/3600/manifest_duration/3600/demuxed/1/maudio/1/bui/AZIlyChIpOkJVPCblfRutwJk4inWmN62p4GJGtgBLzRHX2CVH4wz4ESyhUi7UWWaIvTqH6qOH3KZLiFQ/spc/nfZ8Zrw4_wWW-fP9l1DLMULzII9kOQrD-xvO686VI1-WcSeYQVJbyU4OP6eZ/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565116%2C52338434/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cdemuxed%2Cmaudio%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIgfu-ADvpPhjqcusmdMFlHm_ax8f_E8l_FC_GoVi37p24CIQCv0Owev8lHKoZMJ7SgyfmpMCiIbdLYhG6P_N0OzzZEVw%3D%3D/file/index.m3u8",
           "logo_url": "https://up6.cc/2026/11/179427366746641.jpeg",
           "drm_id": "",
           "drm_key": "",
-          "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
-          "referer": "https://li0.highperformanceconnect.shop/",
-          "order": 0,
-          "headers": {
-            "Origin": "https://li0.highperformanceconnect.shop"
-          }
+          "user_agent": "",
+          "referer": "",
+          "order": 0
         },
         {
           "channel_name": "العراقية العامة",
@@ -1364,24 +1361,6 @@
           "user_agent": "",
           "referer": "",
           "order": 5
-        },
-        {
-          "channel_name": "تجريبي",
-          "url": "https://top.cloud-ip.cc/live/D76D3223F0A7195FDFFAC2AA477FAE93/180.ts",
-          "logo_url": "",
-          "drm_id": "",
-          "drm_key": "",
-          "user_agent": "Vivid-fda720ac6ea9f143d01969d0",
-          "referer": "",
-          "order": 6,
-          "headers": {
-            "X-Integrity": "1798809501.fd9e3f18d0b05a17f59e3b8c80c1726ac00ce5b8391640789d27369bad8da2e2",
-            "X-Mood-Sig": "9bf417a38223a632655dad3f8a82976af9b8562e7d52f64f4bd2b8d57619d395",
-            "Icy-MetaData": "1",
-            "X-App-Sig": "95210a979ae45b53d98ea057c0d7d99b1d4030cf9efdd640de05e2a331956992",
-            "Accept-Encoding": "identity",
-            "Host": "top.cloud-ip.cc:8443"
-          }
         }
       ],
       "image": "https://l.top4top.io/p_3969ueimk0.jpeg"
