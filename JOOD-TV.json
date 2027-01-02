@@ -101,6 +101,16 @@
               "user_agent": "Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36",
               "referer": "",
               "order": 7
+            },
+            {
+              "channel_name": "NSER",
+              "url": "https://super-tvlive.ai.studio/live/ok/18118177136364.m3u8",
+              "logo_url": "",
+              "drm_id": "",
+              "drm_key": "",
+              "user_agent": "",
+              "referer": "",
+              "order": 8
             }
           ],
           "image": "https://j.top4top.io/p_3934fpp9i0.jpg"
